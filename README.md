@@ -26,6 +26,24 @@ Photo / upload
 - Backend: FastAPI → **Render** (Tesseract installed at build time)
 - Data: Supabase (Postgres + storage), with local JSON fallback so it runs with zero accounts
 
+## Datasets used
+
+All 4 open datasets are downloaded into `data/raw/` by `python data/download_datasets.py`
+(manifest: `data/raw/download_manifest.json`). Binary data is **not committed** to GitHub —
+the downloader is resumable and reproduces the exact files.
+
+| Dataset | Source (Hugging Face) | Type | Rows | Size | Used for |
+|---|---|---|---:|---:|---|
+| Sparrow | `katanaml-org/invoices-donut-data-v1` | real | 501 | 197.5 MB | labelled invoice headers, line items, totals + real OCR/evaluation |
+| mychen76 OCR v1 | `mychen76/invoices-and-receipts_ocr_v1` | real | 2,238 | 281.7 MB | real OCR label wording mining + receipt evaluation (490 Sparrow duplicates removed) |
+| SROIE | `jsdnrs/ICDAR2019-SROIE` | real | 987 | 509.7 MB | real receipt evaluation (company/date/address/total) |
+| Indian GST | `Divya52/indian-gst-invoices` | synthetic | 2,064 | 469.6 MB | Indian GST vocabulary + full-pipeline accuracy harness |
+
+Total: **5,790 raw rows → 5,289 unique documents**; 126,284 labelled field values; 9,685 line items.
+Real label wording mined from these datasets: 60 cleaned wordings (24 columns, 27 new base wordings).
+Honest note: no public labelled *real* Indian GST invoice dataset exists, so Indian GST images are
+synthetic; Sparrow/mychen76/SROIE are real but mostly US/EU invoices and receipts.
+
 ## Run locally
 
 ```powershell
@@ -50,10 +68,24 @@ Open `http://localhost:5173`. Without Supabase credentials the app saves to
 3. Vercel: import `frontend/` as a Vite project; set the API URL if needed.
 4. Set `CORS_ORIGINS` on the backend to the Vercel URL.
 
+## ML & verification
+
+- `notebooks/model_comparison.ipynb` — end-to-end label-classifier pipeline (42 cells, 9 charts):
+  load → clean/dedupe → mine real label wording → 2,064 unique rows / 160 base wordings →
+  TF-IDF char 2–5 + LogisticRegression (2.0 MB) → 9-model comparison → saved joblib.
+  Leakage-audited: variant split **0.9298**, unseen-wording grouped CV **0.5594 ± 0.0316**.
+- `backend/experiments/real_invoice_accuracy.py` + `notebooks/real_invoice_accuracy.ipynb` —
+  full OCR-to-field pipeline on **100 unseen images / 784 gold values**:
+  strict recall **0.1747**, lenient **0.1901**, precision **0.3356**, auto-accept precision
+  **0.4692** (on real labelled invoices: 0.268 recall / 0.510 precision / 93% auto-accept
+  precision). Both views are reported honestly; human review is core to the product.
+
 ## Testing
 
+- Smoke test (with `TESSDATA_PREFIX` and `TESSERACT_CMD` set):
+  `cd backend && python -m app.smoke_test` → 42 words, 11 pairs, 9/9 real fields.
+- Accuracy harness: `cd backend && python -m experiments.real_invoice_accuracy`
 - Offline: mock `KeyValue` pairs through `matcher.map_fields()` (no OCR needed).
-- Smoke test: public invoice images from the internet (owner agreed, 2026-12-12).
 - Final accuracy: anonymised real invoices from the business (optional but best).
 
 ## Docs (single source of truth)
