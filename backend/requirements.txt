@@ -1,0 +1,14 @@
+# InvoiceLens backend — minimal set (free-tier friendly)
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+numpy
+opencv-python-headless
+pytesseract
+rapidfuzz
+requests
+pandas
+scikit-learn
+# Optional upgrade only (heavier): sentence-transformers
+# Optional, only for dataset mining / retraining from data/raw (not needed to run the API): pyarrow

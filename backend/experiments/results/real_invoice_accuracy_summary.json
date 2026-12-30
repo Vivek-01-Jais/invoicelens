@@ -1,0 +1,430 @@
+{
+  "run_date": "2026-12-30",
+  "seed": {
+    "sparrow": 30,
+    "sroie": 25,
+    "mychen": 20,
+    "gst": 25
+  },
+  "images": 100,
+  "total_seconds": 202.1,
+  "mean_seconds_per_image": 2.02,
+  "overall": {
+    "gold_fields": 784,
+    "correct_lenient": 149,
+    "correct_strict": 137,
+    "recall_lenient": 0.1901,
+    "recall_strict": 0.1747,
+    "precision_lenient": 0.3356,
+    "f1_lenient": 0.2427,
+    "auto_accepted": 130,
+    "auto_accepted_correct": 61
+  },
+  "strict_recall": 0.1747,
+  "lenient_recall": 0.1901,
+  "precision_lenient": 0.3356,
+  "auto_accept_precision": 0.4692,
+  "auto_accept_share": 0.144,
+  "by_dataset": {
+    "Indian GST (synthetic)": {
+      "gold_fields": 318,
+      "correct_lenient": 59,
+      "correct_strict": 52,
+      "recall_lenient": 0.1855,
+      "recall_strict": 0.1635,
+      "precision_lenient": 0.345,
+      "f1_lenient": 0.2413,
+      "auto_accepted": 73,
+      "auto_accepted_correct": 29
+    },
+    "SROIE (real receipts)": {
+      "gold_fields": 100,
+      "correct_lenient": 9,
+      "correct_strict": 5,
+      "recall_lenient": 0.09,
+      "recall_strict": 0.05,
+      "precision_lenient": 0.1111,
+      "f1_lenient": 0.0994,
+      "auto_accepted": 16,
+      "auto_accepted_correct": 0
+    },
+    "Sparrow (real invoices)": {
+      "gold_fields": 280,
+      "correct_lenient": 75,
+      "correct_strict": 75,
+      "recall_lenient": 0.2679,
+      "recall_strict": 0.2679,
+      "precision_lenient": 0.5102,
+      "f1_lenient": 0.3513,
+      "auto_accepted": 30,
+      "auto_accepted_correct": 28
+    },
+    "mychen76 (real receipts)": {
+      "gold_fields": 86,
+      "correct_lenient": 6,
+      "correct_strict": 5,
+      "recall_lenient": 0.0698,
+      "recall_strict": 0.0581,
+      "precision_lenient": 0.1333,
+      "f1_lenient": 0.0916,
+      "auto_accepted": 11,
+      "auto_accepted_correct": 4
+    }
+  },
+  "by_column": {
+    "buyer_gstin": {
+      "gold_fields": 52,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "unit": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "item_description": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 11,
+      "auto_accepted_correct": 0
+    },
+    "discount": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 2,
+      "auto_accepted_correct": 0
+    },
+    "quantity": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "total_quantity": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 2,
+      "auto_accepted_correct": 0
+    },
+    "buyer_address": {
+      "gold_fields": 19,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "cgst_amount": {
+      "gold_fields": 25,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "sgst_amount": {
+      "gold_fields": 25,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "igst_amount": {
+      "gold_fields": 25,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "igst_rate": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "cgst_rate": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "sgst_rate": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "amount": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "hsn_code": {
+      "gold_fields": 0,
+      "correct_lenient": 0,
+      "correct_strict": 0,
+      "recall_lenient": 0.0,
+      "recall_strict": 0.0,
+      "precision_lenient": 0.0,
+      "f1_lenient": 0.0,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "tax_amount": {
+      "gold_fields": 41,
+      "correct_lenient": 1,
+      "correct_strict": 1,
+      "recall_lenient": 0.0244,
+      "recall_strict": 0.0244,
+      "precision_lenient": 0.2,
+      "f1_lenient": 0.0435,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "subtotal": {
+      "gold_fields": 43,
+      "correct_lenient": 2,
+      "correct_strict": 2,
+      "recall_lenient": 0.0465,
+      "recall_strict": 0.0465,
+      "precision_lenient": 0.2,
+      "f1_lenient": 0.0755,
+      "auto_accepted": 9,
+      "auto_accepted_correct": 2
+    },
+    "supplier_gstin": {
+      "gold_fields": 53,
+      "correct_lenient": 5,
+      "correct_strict": 5,
+      "recall_lenient": 0.0943,
+      "recall_strict": 0.0943,
+      "precision_lenient": 0.1471,
+      "f1_lenient": 0.1149,
+      "auto_accepted": 19,
+      "auto_accepted_correct": 5
+    },
+    "buyer_name": {
+      "gold_fields": 53,
+      "correct_lenient": 6,
+      "correct_strict": 5,
+      "recall_lenient": 0.1132,
+      "recall_strict": 0.0943,
+      "precision_lenient": 0.2857,
+      "f1_lenient": 0.1622,
+      "auto_accepted": 4,
+      "auto_accepted_correct": 0
+    },
+    "grand_total": {
+      "gold_fields": 96,
+      "correct_lenient": 13,
+      "correct_strict": 13,
+      "recall_lenient": 0.1354,
+      "recall_strict": 0.1354,
+      "precision_lenient": 0.2364,
+      "f1_lenient": 0.1722,
+      "auto_accepted": 23,
+      "auto_accepted_correct": 11
+    },
+    "supplier_address": {
+      "gold_fields": 63,
+      "correct_lenient": 11,
+      "correct_strict": 6,
+      "recall_lenient": 0.1746,
+      "recall_strict": 0.0952,
+      "precision_lenient": 0.275,
+      "f1_lenient": 0.2136,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "supplier_name": {
+      "gold_fields": 91,
+      "correct_lenient": 18,
+      "correct_strict": 12,
+      "recall_lenient": 0.1978,
+      "recall_strict": 0.1319,
+      "precision_lenient": 0.2222,
+      "f1_lenient": 0.2093,
+      "auto_accepted": 0,
+      "auto_accepted_correct": 0
+    },
+    "invoice_date": {
+      "gold_fields": 92,
+      "correct_lenient": 29,
+      "correct_strict": 29,
+      "recall_lenient": 0.3152,
+      "recall_strict": 0.3152,
+      "precision_lenient": 0.8788,
+      "f1_lenient": 0.464,
+      "auto_accepted": 3,
+      "auto_accepted_correct": 1
+    },
+    "invoice_no": {
+      "gold_fields": 53,
+      "correct_lenient": 30,
+      "correct_strict": 30,
+      "recall_lenient": 0.566,
+      "recall_strict": 0.566,
+      "precision_lenient": 0.6667,
+      "f1_lenient": 0.6122,
+      "auto_accepted": 35,
+      "auto_accepted_correct": 28
+    },
+    "taxable_value": {
+      "gold_fields": 25,
+      "correct_lenient": 15,
+      "correct_strict": 15,
+      "recall_lenient": 0.6,
+      "recall_strict": 0.6,
+      "precision_lenient": 0.7895,
+      "f1_lenient": 0.6818,
+      "auto_accepted": 21,
+      "auto_accepted_correct": 14
+    },
+    "payment_mode": {
+      "gold_fields": 28,
+      "correct_lenient": 19,
+      "correct_strict": 19,
+      "recall_lenient": 0.6786,
+      "recall_strict": 0.6786,
+      "precision_lenient": 0.5758,
+      "f1_lenient": 0.623,
+      "auto_accepted": 1,
+      "auto_accepted_correct": 0
+    }
+  },
+  "by_meta": {
+    "Indian GST (synthetic) / clean": {
+      "gold_fields": 102,
+      "correct_lenient": 22,
+      "correct_strict": 22,
+      "recall_lenient": 0.2157,
+      "recall_strict": 0.2157,
+      "precision_lenient": 0.3438,
+      "f1_lenient": 0.2651,
+      "auto_accepted": 24,
+      "auto_accepted_correct": 15
+    },
+    "Indian GST (synthetic) / photo": {
+      "gold_fields": 129,
+      "correct_lenient": 16,
+      "correct_strict": 11,
+      "recall_lenient": 0.124,
+      "recall_strict": 0.0853,
+      "precision_lenient": 0.32,
+      "f1_lenient": 0.1788,
+      "auto_accepted": 25,
+      "auto_accepted_correct": 5
+    },
+    "Indian GST (synthetic) / scan": {
+      "gold_fields": 87,
+      "correct_lenient": 21,
+      "correct_strict": 19,
+      "recall_lenient": 0.2414,
+      "recall_strict": 0.2184,
+      "precision_lenient": 0.3684,
+      "f1_lenient": 0.2917,
+      "auto_accepted": 24,
+      "auto_accepted_correct": 9
+    },
+    "SROIE (real receipts) / real": {
+      "gold_fields": 100,
+      "correct_lenient": 9,
+      "correct_strict": 5,
+      "recall_lenient": 0.09,
+      "recall_strict": 0.05,
+      "precision_lenient": 0.1111,
+      "f1_lenient": 0.0994,
+      "auto_accepted": 16,
+      "auto_accepted_correct": 0
+    },
+    "Sparrow (real invoices) / real": {
+      "gold_fields": 280,
+      "correct_lenient": 75,
+      "correct_strict": 75,
+      "recall_lenient": 0.2679,
+      "recall_strict": 0.2679,
+      "precision_lenient": 0.5102,
+      "f1_lenient": 0.3513,
+      "auto_accepted": 30,
+      "auto_accepted_correct": 28
+    },
+    "mychen76 (real receipts) / real": {
+      "gold_fields": 86,
+      "correct_lenient": 6,
+      "correct_strict": 5,
+      "recall_lenient": 0.0698,
+      "recall_strict": 0.0581,
+      "precision_lenient": 0.1333,
+      "f1_lenient": 0.0916,
+      "auto_accepted": 11,
+      "auto_accepted_correct": 4
+    }
+  }
+}

@@ -1,0 +1,38 @@
+group,name,gold_fields,correct_lenient,correct_strict,recall_lenient,recall_strict,precision_lenient,f1_lenient,auto_accepted,auto_accepted_correct
+overall,ALL,784,149,137,0.1901,0.1747,0.3356,0.2427,130,61
+by_dataset,Indian GST (synthetic),318,59,52,0.1855,0.1635,0.345,0.2413,73,29
+by_dataset,SROIE (real receipts),100,9,5,0.09,0.05,0.1111,0.0994,16,0
+by_dataset,Sparrow (real invoices),280,75,75,0.2679,0.2679,0.5102,0.3513,30,28
+by_dataset,mychen76 (real receipts),86,6,5,0.0698,0.0581,0.1333,0.0916,11,4
+by_column,buyer_gstin,52,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,unit,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,item_description,0,0,0,0.0,0.0,0.0,0.0,11,0
+by_column,discount,0,0,0,0.0,0.0,0.0,0.0,2,0
+by_column,quantity,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,total_quantity,0,0,0,0.0,0.0,0.0,0.0,2,0
+by_column,buyer_address,19,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,cgst_amount,25,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,sgst_amount,25,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,igst_amount,25,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,igst_rate,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,cgst_rate,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,sgst_rate,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,amount,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,hsn_code,0,0,0,0.0,0.0,0.0,0.0,0,0
+by_column,tax_amount,41,1,1,0.0244,0.0244,0.2,0.0435,0,0
+by_column,subtotal,43,2,2,0.0465,0.0465,0.2,0.0755,9,2
+by_column,supplier_gstin,53,5,5,0.0943,0.0943,0.1471,0.1149,19,5
+by_column,buyer_name,53,6,5,0.1132,0.0943,0.2857,0.1622,4,0
+by_column,grand_total,96,13,13,0.1354,0.1354,0.2364,0.1722,23,11
+by_column,supplier_address,63,11,6,0.1746,0.0952,0.275,0.2136,0,0
+by_column,supplier_name,91,18,12,0.1978,0.1319,0.2222,0.2093,0,0
+by_column,invoice_date,92,29,29,0.3152,0.3152,0.8788,0.464,3,1
+by_column,invoice_no,53,30,30,0.566,0.566,0.6667,0.6122,35,28
+by_column,taxable_value,25,15,15,0.6,0.6,0.7895,0.6818,21,14
+by_column,payment_mode,28,19,19,0.6786,0.6786,0.5758,0.623,1,0
+by_meta,Indian GST (synthetic) / clean,102,22,22,0.2157,0.2157,0.3438,0.2651,24,15
+by_meta,Indian GST (synthetic) / photo,129,16,11,0.124,0.0853,0.32,0.1788,25,5
+by_meta,Indian GST (synthetic) / scan,87,21,19,0.2414,0.2184,0.3684,0.2917,24,9
+by_meta,SROIE (real receipts) / real,100,9,5,0.09,0.05,0.1111,0.0994,16,0
+by_meta,Sparrow (real invoices) / real,280,75,75,0.2679,0.2679,0.5102,0.3513,30,28
+by_meta,mychen76 (real receipts) / real,86,6,5,0.0698,0.0581,0.1333,0.0916,11,4

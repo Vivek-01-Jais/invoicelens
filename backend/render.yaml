@@ -1,0 +1,14 @@
+# Deploy from the backend/ directory (blueprint runtime: docker).
+services:
+  - type: web
+    name: invoicelens-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    context: .
+    envVars:
+      - key: TESSERACT_LANG
+        value: eng+hin
+      - key: CORS_ORIGINS
+        value: https://your-frontend.vercel.app
+      # SUPABASE_URL / SUPABASE_KEY: add after creating the Supabase project.

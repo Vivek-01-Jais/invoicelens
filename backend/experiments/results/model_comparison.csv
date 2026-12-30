@@ -1,0 +1,10 @@
+run_date,model,unseen_acc,unseen_acc_std,unseen_macro_f1,unseen_log_loss,unseen_confidence,variant_acc,variant_macro_f1,variant_log_loss,variant_confidence,train_seconds,size_kb,notes
+2026-12-30,LogisticRegression C=4 (production),0.5594,0.0316,0.4599,1.6129,0.517,0.9298,0.9246,0.4584,0.713,1.825,1956.9,softmax over 30 classes
+2026-12-30,LinearSVC C=1,0.5371,0.0501,0.4278,,,0.9346,0.926,,,0.109,1956.8,"margin only, no probabilities"
+2026-12-30,LinearSVC C=1 + sigmoid calibration,0.5463,0.0602,0.4276,1.6574,0.529,0.9249,0.9151,0.3581,0.77,0.539,5882.6,"3-fold Platt scaling, 30x one-vs-rest"
+2026-12-30,MultinomialNB alpha=0.1,0.5157,0.0524,0.4027,2.2844,0.754,0.8935,0.8851,0.3192,0.882,0.014,3911.0,count assumption
+2026-12-30,MultinomialNB alpha=1.0,0.4874,0.0215,0.3781,1.9437,0.478,0.8184,0.7757,0.8547,0.598,0.017,3911.0,"count assumption, stronger smoothing"
+2026-12-30,ComplementNB alpha=1.0,0.4565,0.0353,0.3475,2.5011,0.199,0.7797,0.7567,1.8128,0.245,0.014,3976.2,NB variant
+2026-12-30,BernoulliNB alpha=1.0,0.3361,0.0504,0.2278,20.4754,0.973,0.4915,0.3143,14.4898,0.964,0.016,3911.1,binarised tf-idf
+2026-12-30,DecisionTree,0.3987,0.0504,0.3144,21.6716,1.0,0.8499,0.8454,5.4109,1.0,0.477,139.4,single tree
+2026-12-30,RandomForest n=200,0.4582,0.0432,0.3742,2.8036,0.474,0.9516,0.9461,0.4074,0.719,1.285,55050.6,tree ensemble
