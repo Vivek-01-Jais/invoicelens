@@ -84,6 +84,7 @@ Format: `YYYY-MM-DD | item | change | verification output`
 2026-12-30 | backend/app/{layout,matcher,main}.py | safety fixes found by real-image audit: drop OCR garbage + table headers; disable partial/ML votes on long lines; multi-value auto-accept guard; duplicate canonical -> unmapped; low OCR quality warning | 20-image pilot strict 0.100->0.181, precision 0.150->0.352, auto-accept precision 0.238->0.364; smoke 9/9; owner's low-light photo rows 25->8 + warning (F76/F78)
 2026-12-30 | notebooks/real_invoice_accuracy.ipynb | visual Key Findings notebook built + executed from harness results: 4 charts, plain-English interpretation of dataset/column/auto-accept/quality results and ranked improvements | nbclient execution: 17 cells, 4 PNG charts, 0 errors, 273.7 KB (F77)
 2026-12-30 | docs/FACTS.md, docs/DECISIONS.md, docs/HANDOFF.md, docs/PROJECT_STATUS.md, docs/BUILD_LOG.docx | recorded F75-F78, safety-guard decision, honest full-pipeline caveats, refreshed live state, BUILD_LOG entry 32 | files re-read
+2026-12-30 | .gitignore, README.md, git repo | excluded data/raw/ + tools/ + node_modules/dist; added Datasets used table and ML/verification metrics to README; `git init -b main`, 63 files / 3.16 MB, 2 commits (177e52c, 812c758), awaiting remote URL + credentials for push | `git ls-files`, `git log`, `git status` clean (F79)
 ```
 
 Rule: no entry without a verification output. Never edit old entries.
