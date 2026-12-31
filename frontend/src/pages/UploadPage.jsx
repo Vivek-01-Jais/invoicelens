@@ -1,7 +1,8 @@
 // WHY: the capture/drop step before extraction — file, webcam, or one-click sample.
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Icon from '../icons'
 import { fileSize } from '../format'
+import { analyseSource } from '../quality'
 
 const HOW = [
   { icon: 'scan', title: 'Read the invoice', text: 'Bilingual OCR (English + Hindi) reads words and their positions.' },
@@ -14,6 +15,26 @@ export default function UploadPage({
   onPick, onUpload, onSample, onStartCamera, onCapture, onStopCamera, onClear,
 }) {
   const [dragOver, setDragOver] = useState(false)
+  const [quality, setQuality] = useState(null)
+
+  // Check a selected file's brightness & sharpness before it reaches OCR.
+  useEffect(() => {
+    if (!imageUrl) { setQuality(null); return }
+    const img = new Image()
+    img.onload = () => setQuality(analyseSource(img))
+    img.src = imageUrl
+  }, [imageUrl])
+
+  // Live camera preview quality check (every 900 ms while the camera is on).
+  useEffect(() => {
+    if (!cameraOn) return
+    const timer = window.setInterval(() => {
+      if (videoRef.current && videoRef.current.videoWidth) {
+        setQuality(analyseSource(videoRef.current))
+      }
+    }, 900)
+    return () => window.clearInterval(timer)
+  }, [cameraOn, videoRef])
 
   function onDrop(e) {
     e.preventDefault()
@@ -51,6 +72,14 @@ export default function UploadPage({
               <small>{fileSize(file.size)} · ready to process</small>
             </div>
             <button className="icon-btn" onClick={onClear} title="Remove file" aria-label="Remove file"><Icon name="x" size={16} /></button>
+          </div>
+        )}
+
+        {quality && (
+          <div className={'quality-strip ' + quality.tone} role="status">
+            <Icon name={quality.ok ? 'check' : 'alert'} size={15} />
+            <strong>Photo quality: {quality.label}</strong>
+            <span className="muted">{quality.hint}</span>
           </div>
         )}
 

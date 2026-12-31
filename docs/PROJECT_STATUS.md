@@ -31,6 +31,7 @@
 | Submission deck + report | `InvoiceLens_Presentation.pptx` (6 slides, 5 mail sections), `docs/InvoiceLens_Report.docx` (5 sections + appendix), `docs/figures/` | F82 |
 | GitHub repo | Public repo `https://github.com/Vivek-01-Jais/invoicelens` created + pushed via Windows Credential Manager auth | F82 |
 | Supabase readiness | `invoices` JSONB schema + `vendor_templates` persistence verified via local PostgREST stub; live project credentials still needed | F83 |
+| Camera quality meter | Live brightness + Laplacian sharpness check warns Too dark / Blurry before OCR (calibrated on real photos) | F85 |
 | Docs | contract, rules, schema, tech chart, setup guide, single Word BUILD_LOG (entries 1–35) | docs/ |
 
 ## ⌛ PENDING for competition (mail requirements + ML backlog)

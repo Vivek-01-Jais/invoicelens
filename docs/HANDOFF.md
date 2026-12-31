@@ -58,9 +58,10 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 | OCR safety guards + illumination preprocessing | VERIFIED | illumination normalisation + CLAHE; adaptive Tesseract PSM 6/11 selection (higher-confidence reading); layout garbage/table-header filter; long-line partial/ML block; multi-value auto-accept guard; duplicate canonical -> unmapped; low-quality guard returns 0 fields + retake warning; smoke 9/9, owner's low-light photo 25/36 junk rows -> 0 fields + warning (F76/F78/F80/F81) |
 | RAG vendor templates, Supabase schema, Docker/Render/Vercel configs | VERIFIED | files + docs |
 | Receipt entity path (`app/receipts.py`) | VERIFIED | needs_review hints (<=0.80) for unlabelled bills; SROIE recall 0.080->0.140; overall strict 0.1798 / lenient 0.1926 / precision 0.3363 / auto-accept 0.5191; smoke 9/9 (F84) |
+| Live camera/file quality meter | VERIFIED | `frontend/src/quality.js` brightness + Laplacian sharpness, calibrated on real photos; 900 ms camera check + file check; warns Too dark / Blurry before OCR; build 33 modules, 0 errors (F85) |
 | Supabase backend readiness | VERIFIED (local stub) | `database/schema.sql` matches `store.py` (JSONB invoices); `rag.py` persists vendor_templates in Supabase with local fallback; full save/patch/spend/template/delete round trip against a local PostgREST stub OK; awaiting live Supabase URL + service_role key (F83) |
 | Submission deliverables | VERIFIED | `InvoiceLens_Presentation.pptx` (6 slides, all 5 mail sections + quantified findings), `docs/InvoiceLens_Report.docx` (5 sections + appendix, 5 tables, 2 figures), `docs/figures/`; public GitHub repo `https://github.com/Vivek-01-Jais/invoicelens` pushed via Windows Credential Manager auth (F82) |
-| Docs: FACTS (F1–F82), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–35) | VERIFIED | files in `docs/` |
+| Docs: FACTS (F1–F85), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–38) | VERIFIED | files in `docs/` |
 
 ---
 
