@@ -91,6 +91,7 @@ Format: `YYYY-MM-DD | item | change | verification output`
 2026-12-31 | InvoiceLens_Presentation.pptx + docs/InvoiceLens_Report.docx + docs/figures/ | built 6-slide presentation and 5-section competition report from verified F1-F81 metrics, dataset table, GitHub link and UI screenshots | pptx 6 slides / 2 tables / 1 figure; docx 54 paragraphs / 5 tables / 2 figures / 433.4 KB (F82)
 2026-12-31 | GitHub | verified git auth via Windows Credential Manager (Vivek-01-Jais), created public repo `Vivek-01-Jais/invoicelens` and pushed main | GitHub API 201 + `git push -u origin main` OK; repo link https://github.com/Vivek-01-Jais/invoicelens (F82)
 2026-12-31 | database/schema.sql, backend/app/{store,rag}.py, .env.example, requirements.txt, README.md | Supabase readiness: invoices JSONB schema matches store.py, field_details synced on PATCH, vendor_templates persisted in Supabase with local fallback, service_role note, joblib explicit, deploy guide | full save/list/patch/spend/template-upsert/delete round-trip against local PostgREST stub OK (F83)
+2026-12-31 | backend/app/receipts.py + main.py | receipt entity path for unlabelled bills (vendor/date/bill no/total/first item, needs_review <=0.80, low-OCR guard first); re-ran 100-image harness, synced notebook/report/deck | strict 0.1798, lenient 0.1926, precision 0.3363, auto-accept 0.5191; SROIE recall 0.080->0.140; smoke 9/9 (F84)
 ```
 
 Rule: no entry without a verification output. Never edit old entries.

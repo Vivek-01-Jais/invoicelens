@@ -1,6 +1,6 @@
 dataset,meta,image_id,column,gold,predicted,confidence,status,strict,lenient,extracted_present
 Sparrow (real invoices),real,invoice_416.jpg,invoice_no,40122783,40122783,0.897,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_416.jpg,invoice_date,12/03/2019,12/03/2019,0.798,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_416.jpg,invoice_date,12/03/2019,12/03/2019,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_416.jpg,supplier_name,"Davis, Jones and Smith 57198 Adrian Squares Lunachester, AZ 52099",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_416.jpg,buyer_name,"Contreras-Gray 394 White Camp Apt. 202 Fraziershire, NY 14255",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_416.jpg,supplier_gstin,966-84-3884,,0.0,missing,0,0,0
@@ -10,7 +10,7 @@ Sparrow (real invoices),real,invoice_416.jpg,subtotal,"$ 129,11",,0.0,missing,0,
 Sparrow (real invoices),real,invoice_416.jpg,tax_amount,"$ 12,91",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_416.jpg,grand_total,"$ 142,02","$ 129,11 $ 12,91 $ 142,02",0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_129.jpg,invoice_no,20850516,20850516,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_129.jpg,invoice_date,07/10/2017,07/10/2017,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_129.jpg,invoice_date,07/10/2017,07/10/2017,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_129.jpg,supplier_name,Carney-Rogers USNS Peterson FPO AP 71052,Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_129.jpg,buyer_name,"Duncan, Mendoza and Mitchell 21954 Eduardo Passage South Brianchester, MI 84023",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_129.jpg,supplier_gstin,902-92-0164,,0.0,missing,0,0,0
@@ -29,7 +29,7 @@ Sparrow (real invoices),real,invoice_331.jpg,payment_mode,GB61GZVZ46496690777484
 Sparrow (real invoices),real,invoice_331.jpg,subtotal,"$6411,35",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_331.jpg,tax_amount,"$ 641,14",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_331.jpg,grand_total,"$7052,49",,0.0,missing,0,0,0
-Sparrow (real invoices),real,invoice_474.jpg,invoice_no,53553822,53553822,0.896,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_474.jpg,invoice_no,53553822,53553822,0.895,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_474.jpg,invoice_date,07/24/2012,07/24/2012,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_474.jpg,supplier_name,"Lee-Brown 082 Christopher Club Apt. 771 Thomasberg, OH 42949",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_474.jpg,buyer_name,"Bass, Kelly and Barnes 54916 Diana Passage Apt. 658 East Steven, NV 32196",,0.0,missing,0,0,0
@@ -39,7 +39,7 @@ Sparrow (real invoices),real,invoice_474.jpg,payment_mode,GB21NRBX59248288874823
 Sparrow (real invoices),real,invoice_474.jpg,subtotal,"$ 23 399,04",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_474.jpg,tax_amount,"$2339,90",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_474.jpg,grand_total,"$ 25 738,94",,0.0,missing,0,0,0
-Sparrow (real invoices),real,invoice_218.jpg,invoice_no,69941787,69941787,0.897,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_218.jpg,invoice_no,69941787,69941787,0.896,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_218.jpg,invoice_date,03/03/2012,03/03/2012,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_218.jpg,supplier_name,"Hanson PLC 2433 Johnston Lights Suite 326 West Robertfort, IN 78530",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_218.jpg,buyer_name,"Nelson-Chandler 6461 Kendra Ridge Apt. 731 West Katherine, MA 65969",,0.0,missing,0,0,0
@@ -49,7 +49,7 @@ Sparrow (real invoices),real,invoice_218.jpg,payment_mode,GB45AEPQ19169532888745
 Sparrow (real invoices),real,invoice_218.jpg,subtotal,"$32338,18",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_218.jpg,tax_amount,"$3233,82",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_218.jpg,grand_total,"$35572,00","$ 32 338,18 $ 3 233,82 $ 35 572,00",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_200.jpg,invoice_no,67651165,67651165,0.895,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_200.jpg,invoice_no,67651165,67651165,0.896,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_200.jpg,invoice_date,05/25/2018,05/25/2018,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_200.jpg,supplier_name,"Harris Ltd 695 Oliver Ways Suite 386 Dawnstad, DC 17193",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_200.jpg,buyer_name,"Atkins, Benton and Cortez 439 Emma Trace South Dannyberg, WI 23002",,0.0,missing,0,0,0
@@ -60,12 +60,12 @@ Sparrow (real invoices),real,invoice_200.jpg,subtotal,"$614,05",,0.0,missing,0,0
 Sparrow (real invoices),real,invoice_200.jpg,tax_amount,"$61,41",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_200.jpg,grand_total,"675,46","$ 614,05 $61,41 $ 675,46",0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_19.jpg,invoice_no,,61660848,0.897,auto_accepted,0,0,1
-Sparrow (real invoices),real,invoice_19.jpg,invoice_date,,05/30/2019,0.798,needs_review,0,0,1
+Sparrow (real invoices),real,invoice_19.jpg,invoice_date,,05/30/2019,0.797,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_19.jpg,supplier_name,,Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_19.jpg,payment_mode,,GB80LOJV60789804948690,0.672,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_19.jpg,grand_total,,"$ 24,12 $ 2,41 $ 26,53",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_143.jpg,invoice_no,26675003,26675003,0.897,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_143.jpg,invoice_date,10/24/2012,10/24/2012,0.798,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_143.jpg,invoice_no,26675003,26675003,0.896,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_143.jpg,invoice_date,10/24/2012,10/24/2012,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_143.jpg,supplier_name,"Wright-Lucas 602 Lisa Mews Suite 300 Livingstonton, VT 48889",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_143.jpg,buyer_name,"Hayes Inc 959 Michael Ridges Carterhaven, MO 19856",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_143.jpg,supplier_gstin,946-79-2529,,0.0,missing,0,0,0
@@ -74,12 +74,12 @@ Sparrow (real invoices),real,invoice_143.jpg,payment_mode,GB92UKUV22836497179015
 Sparrow (real invoices),real,invoice_143.jpg,subtotal,"$ 161,60",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_143.jpg,tax_amount,"$ 16,16",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_143.jpg,grand_total,"$ 177,76","$ 161,60 $ 16,16 $ 177,76",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_471.jpg,invoice_no,,37107781,0.897,auto_accepted,0,0,1
-Sparrow (real invoices),real,invoice_471.jpg,invoice_date,,07/29/2012,0.798,needs_review,0,0,1
+Sparrow (real invoices),real,invoice_471.jpg,invoice_no,,37107781,0.896,auto_accepted,0,0,1
+Sparrow (real invoices),real,invoice_471.jpg,invoice_date,,07/29/2012,0.797,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_471.jpg,supplier_name,,Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_471.jpg,payment_mode,,GB30TGFD70872253743837,0.672,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_471.jpg,grand_total,,"$ 2 549,93 $ 254,99 $ 2 804,92",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_123.jpg,invoice_no,60178633,60178633,0.897,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_123.jpg,invoice_no,60178633,60178633,0.896,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_123.jpg,invoice_date,12/25/2013,12/25/2013,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_123.jpg,supplier_name,"Mendoza Group 40007 Brown Creek South Meredithburgh, ND 48117",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_123.jpg,buyer_name,"Elliott, Kelly and Warren 70134 Bridges Plains Priceton, CO 07903",,0.0,missing,0,0,0
@@ -90,7 +90,7 @@ Sparrow (real invoices),real,invoice_123.jpg,subtotal,"$ 119,95",,0.0,missing,0,
 Sparrow (real invoices),real,invoice_123.jpg,tax_amount,"$ 11,99",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_123.jpg,grand_total,"$ 131,94","$ 119,95 $11,99 $ 131,94",0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_438.jpg,invoice_no,30126821,30126821,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_438.jpg,invoice_date,11/27/2014,11/27/2014,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_438.jpg,invoice_date,11/27/2014,11/27/2014,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_438.jpg,supplier_name,"Stewart, Arias and Nguyen 71412 Reed Flats Jeromeburgh, ID25524",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_438.jpg,buyer_name,"Holt-Snow 43329 Gentry Landing Suite 524 Hortonside, NH 74585",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_438.jpg,supplier_gstin,908-70-4008,,0.0,missing,0,0,0
@@ -110,7 +110,7 @@ Sparrow (real invoices),real,invoice_18.jpg,subtotal,"$4314,93",,0.0,missing,0,0
 Sparrow (real invoices),real,invoice_18.jpg,tax_amount,"$ 431,49",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_18.jpg,grand_total,"$4746,42","$ 431,49 $ 4",0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_365.jpg,invoice_no,42781500,42781500,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_365.jpg,invoice_date,01/19/2015,01/19/2015,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_365.jpg,invoice_date,01/19/2015,01/19/2015,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_365.jpg,supplier_name,"Parker LLC 3027 Edwin Trail Apt. 332 Sarahstad, HI 62113",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_365.jpg,buyer_name,"Taylor, Keller and Nichols 99562 Contreras Oval Suite 564 Davidview, DC 06204",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_365.jpg,supplier_gstin,931-90-1681,,0.0,missing,0,0,0
@@ -120,7 +120,7 @@ Sparrow (real invoices),real,invoice_365.jpg,subtotal,"$ 48702,56",,0.0,missing,
 Sparrow (real invoices),real,invoice_365.jpg,tax_amount,"$4870,26",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_365.jpg,grand_total,"$53572,82",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_116.jpg,invoice_no,70372519,70372519,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_116.jpg,invoice_date,05/01/2013,05/01/2013,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_116.jpg,invoice_date,05/01/2013,05/01/2013,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_116.jpg,supplier_name,"Williamson, Murphy and Winters 6341 Pamela Views Smithtown, DC 63428",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_116.jpg,buyer_name,"Brown, Rodriguez and Lopez 8747 Charles Alley Sherrybury, CT 27957",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_116.jpg,supplier_gstin,970-75-4240,,0.0,missing,0,0,0
@@ -129,8 +129,8 @@ Sparrow (real invoices),real,invoice_116.jpg,payment_mode,GB19KZPB65453134501012
 Sparrow (real invoices),real,invoice_116.jpg,subtotal,"$4469,89",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_116.jpg,tax_amount,"$ 446,99",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_116.jpg,grand_total,"$4916,88","$ 4 469,89 $ 446,99",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_390.jpg,invoice_no,33784215,33784215,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_390.jpg,invoice_date,03/24/2018,03/24/2018,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_390.jpg,invoice_no,33784215,33784215,0.897,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_390.jpg,invoice_date,03/24/2018,03/24/2018,0.798,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_390.jpg,supplier_name,"Hart-Johnson 244 Jennifer Fort Millsstad, TN 37715",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_390.jpg,buyer_name,"Martin and Sons 511 Moore Streets Suite 141 North Matthewland, MN 20879",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_390.jpg,supplier_gstin,913-74-7344,,0.0,missing,0,0,0
@@ -139,8 +139,8 @@ Sparrow (real invoices),real,invoice_390.jpg,payment_mode,GB80GQQM83063676172071
 Sparrow (real invoices),real,invoice_390.jpg,subtotal,"$56,78",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_390.jpg,tax_amount,"$5,68",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_390.jpg,grand_total,"$62,46","$ 56,78 $5,68 $ 62,46",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_3.jpg,invoice_no,19471831,19471831,0.896,auto_accepted,1,1,1
-Sparrow (real invoices),real,invoice_3.jpg,invoice_date,04/09/2014,04/09/2014,0.797,needs_review,1,1,1
+Sparrow (real invoices),real,invoice_3.jpg,invoice_no,19471831,19471831,0.895,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_3.jpg,invoice_date,04/09/2014,04/09/2014,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_3.jpg,supplier_name,"Palmer Ltd 9790 Bauer Hills Apt. 146 South Patriciaton, SD 32497",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_3.jpg,buyer_name,"Rios, Oneill and Rowe 3571 Tina Trafficway Buckleyland, LA 97688",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_3.jpg,supplier_gstin,924-71-1106,,0.0,missing,0,0,0
@@ -149,7 +149,7 @@ Sparrow (real invoices),real,invoice_3.jpg,payment_mode,GB05YUTG50853913677557,G
 Sparrow (real invoices),real,invoice_3.jpg,subtotal,"$ 40 677,81",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_3.jpg,tax_amount,"$4067,78",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_3.jpg,grand_total,"$ 44 745,59",,0.0,missing,0,0,0
-Sparrow (real invoices),real,invoice_389.jpg,invoice_no,23152691,23152691,0.896,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_389.jpg,invoice_no,23152691,23152691,0.897,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_389.jpg,invoice_date,08/01/2015,08/01/2015,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_389.jpg,supplier_name,"Whitaker Ltd 57724 Hall Flats Apt. 570 Robertsonstad, KS 16218",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_389.jpg,buyer_name,"Stout-Miller 80207 Samantha Streets Suite 926 Thomaschester, DE 30356",,0.0,missing,0,0,0
@@ -219,7 +219,7 @@ Sparrow (real invoices),real,invoice_397.jpg,payment_mode,GB33DHDN31437695958879
 Sparrow (real invoices),real,invoice_397.jpg,subtotal,"$7933,79",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_397.jpg,tax_amount,"$ 793,38",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_397.jpg,grand_total,"$8727,17","$ 7 933,79 $ 793,38 $8 727,17",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_366.jpg,invoice_no,96051364,96051364,0.896,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_366.jpg,invoice_no,96051364,96051364,0.895,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_366.jpg,invoice_date,04/28/2020,04/28/2020,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_366.jpg,supplier_name,"Jackson Ltd 134 Catherine Valley Apt. 756 Lake Jennifer, NE 09531",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_366.jpg,buyer_name,"Williams, Fowler and Phillips 115 Mccormick Knolls North Kevin, TN 27580",,0.0,missing,0,0,0
@@ -240,7 +240,7 @@ Sparrow (real invoices),real,invoice_374.jpg,subtotal,"$ 162,79",,0.0,missing,0,
 Sparrow (real invoices),real,invoice_374.jpg,tax_amount,"$ 16,28",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_374.jpg,grand_total,"$ 179,07","$ 162,79 $ 16,28 $ 179,07",0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_374.jpg,unit,,USS Johnston,0.691,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_174.jpg,invoice_no,26838088,26838088,0.897,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_174.jpg,invoice_no,26838088,26838088,0.896,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_174.jpg,invoice_date,05/16/2017,05/16/2017,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_174.jpg,supplier_name,"Montoya PLC 57965 Roach Course Suite 288 Lake Matthew, WY 35612",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_174.jpg,buyer_name,"Moss Inc 1678 Smith Pike West Lauraburgh, SD 71031",,0.0,missing,0,0,0
@@ -250,7 +250,7 @@ Sparrow (real invoices),real,invoice_174.jpg,payment_mode,GB44YXUC66955506983383
 Sparrow (real invoices),real,invoice_174.jpg,subtotal,"$ 158,77",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_174.jpg,tax_amount,"$ 15,88",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_174.jpg,grand_total,"174,65","$ 158,77 $ 15,88 $ 174,65",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_459.jpg,invoice_no,98858130,98858130,0.897,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_459.jpg,invoice_no,98858130,98858130,0.896,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_459.jpg,invoice_date,01/28/2021,01/28/2021,0.797,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_459.jpg,supplier_name,"Dominguez, Jackson and Steele 98309 Stephanie Stream Michaelbury, RI 57219",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_459.jpg,buyer_name,"Rodriguez, Hall and Tanner PSC 6611, Box 2668 APO AP 07491",,0.0,missing,0,0,0
@@ -270,7 +270,7 @@ Sparrow (real invoices),real,invoice_420.jpg,payment_mode,GB85BVLF54030977887543
 Sparrow (real invoices),real,invoice_420.jpg,subtotal,"$ 23,98",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_420.jpg,tax_amount,"$ 2,40",,0.0,missing,0,0,0
 Sparrow (real invoices),real,invoice_420.jpg,grand_total,"$ 26,38","$ 23,98 $ 2,40 $ 26,38",0.81,needs_review,0,0,1
-Sparrow (real invoices),real,invoice_451.jpg,invoice_no,23285582,23285582,0.896,auto_accepted,1,1,1
+Sparrow (real invoices),real,invoice_451.jpg,invoice_no,23285582,23285582,0.895,auto_accepted,1,1,1
 Sparrow (real invoices),real,invoice_451.jpg,invoice_date,12/19/2015,12/19/2015,0.796,needs_review,1,1,1
 Sparrow (real invoices),real,invoice_451.jpg,supplier_name,"Harris-Green 97868 Adam Parkways Salazarshire, WI 44155",Client:,0.81,needs_review,0,0,1
 Sparrow (real invoices),real,invoice_451.jpg,buyer_name,"Good PLC 55068 Dawn Mount Suite 471 Brookstown, KS 60292",,0.0,missing,0,0,0
@@ -295,7 +295,7 @@ SROIE (real receipts),real,X51006414636,invoice_date,6/4/2018,6/4/2018 19:54,0.8
 SROIE (real receipts),real,X51006414636,supplier_address,88 JALAN IBRAHIM SULTAN STULANG LAUT 80300 JOHOR BAHRU,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51006414636,grand_total,270.00,88,0.831,auto_accepted,0,0,1
 SROIE (real receipts),real,X51006414636,supplier_gstin,,00752517120,0.708,needs_review,0,0,1
-SROIE (real receipts),real,X51006414636,item_description,,Amount,0.909,auto_accepted,0,0,1
+SROIE (real receipts),real,X51006414636,item_description,,Amount,0.908,auto_accepted,0,0,1
 SROIE (real receipts),real,X51005746203,supplier_name,SUPER SEVEN CASH & CARRY SDN BHD,PASARAYA BORONG SUPER SEVEN,0.66,needs_review,0,0,1
 SROIE (real receipts),real,X51005746203,invoice_date,01-03-2018,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005746203,supplier_address,"NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",1 Jalan Euro 1,0.63,needs_review,0,1,1
@@ -309,28 +309,31 @@ SROIE (real receipts),real,X51005442334,invoice_date,26 MAR 2018,,0.0,missing,0,
 SROIE (real receipts),real,X51005442334,supplier_address,"12, JALAN TAMPOI 7/4,KAWASAN PARINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005442334,grand_total,$8.20,$8.20,0.701,needs_review,1,1,1
 SROIE (real receipts),real,X51005442334,payment_mode,,Amount,0.894,auto_accepted,0,0,1
-SROIE (real receipts),real,X51006619854,supplier_name,99 SPEED MART S/B,,0.63,needs_review,0,0,0
-SROIE (real receipts),real,X51006619854,invoice_date,04-06-16,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51006619854,supplier_address,"LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1174-PERMATA MAGNA",,0.0,missing,0,0,0
-SROIE (real receipts),real,X51006619854,grand_total,2.10,,0.0,missing,0,0,0
+SROIE (real receipts),real,X51006619854,supplier_name,99 SPEED MART S/B,,0.629,needs_review,0,0,0
+SROIE (real receipts),real,X51006619854,invoice_date,04-06-16,04-04-16,0.78,needs_review,0,0,1
+SROIE (real receipts),real,X51006619854,supplier_address,"LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1174-PERMATA MAGNA","42100 KLANG, SELANGOR",0.62,needs_review,0,1,1
+SROIE (real receipts),real,X51006619854,grand_total,2.10,57,0.8,needs_review,0,0,1
+SROIE (real receipts),real,X51006619854,invoice_no,,000181747712,0.76,needs_review,0,0,1
+SROIE (real receipts),real,X51006619854,item_description,,TRUOTCE भा,0.6,needs_review,0,0,1
 SROIE (real receipts),real,X51006913018,supplier_name,AEON CO. (M) BHD,"SRD FLR, AEON TAMAN MALURT SC",0.66,needs_review,0,0,1
 SROIE (real receipts),real,X51006913018,invoice_date,11/05/2018,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51006913018,supplier_address,"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR","JLN JEJAKA, TAMAN MALURI",0.63,needs_review,0,1,1
 SROIE (real receipts),real,X51006913018,grand_total,458.55,,0.677,needs_review,0,0,0
 SROIE (real receipts),real,X51006913018,supplier_gstin,,002017394688,0.758,needs_review,0,0,1
 SROIE (real receipts),real,X51006913018,buyer_name,,1250016708,0.729,needs_review,0,0,1
-SROIE (real receipts),real,X51006913018,item_description,,-90.00,0.728,needs_review,0,0,1
+SROIE (real receipts),real,X51006913018,item_description,,-90.00,0.729,needs_review,0,0,1
 SROIE (real receipts),real,X51006913018,discount,,~80.00,0.728,needs_review,0,0,1
 SROIE (real receipts),real,X51006913018,subtotal,,"456,55",0.876,auto_accepted,0,0,1
 SROIE (real receipts),real,X51006619704,supplier_name,MR. D.I.Y. (M) SDN BHD,"KAWASAN PERINDUSTRIAN BALAKONG,",0.66,needs_review,0,0,1
 SROIE (real receipts),real,X51006619704,invoice_date,11-01-16,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51006619704,supplier_address,"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR","43300 SERT KEMBANGAN, SELANGOR",0.63,needs_review,0,0,1
 SROIE (real receipts),real,X51006619704,grand_total,RM 32.80,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51006557169,supplier_name,GARDENIA BAKERIES (KL) SDN BHD,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51006557169,invoice_date,01/09/2017,,0.0,missing,0,0,0
+SROIE (real receipts),real,X51006557169,supplier_name,GARDENIA BAKERIES (KL) SDN BHD,wih ro. 3,0.7,needs_review,0,0,1
+SROIE (real receipts),real,X51006557169,invoice_date,01/09/2017,01/09/2017,0.78,needs_review,1,1,1
 SROIE (real receipts),real,X51006557169,supplier_address,"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",,0.0,missing,0,0,0
-SROIE (real receipts),real,X51006557169,grand_total,5.00,,0.0,missing,0,0,0
+SROIE (real receipts),real,X51006557169,grand_total,5.00,9.76,0.8,needs_review,0,0,1
 SROIE (real receipts),real,X51006557169,invoice_no,,7901F7@9,0.718,needs_review,0,0,1
+SROIE (real receipts),real,X51006557169,item_description,,"GROUND FLOOR, NO.",0.6,needs_review,0,0,1
 SROIE (real receipts),real,X51006008092,supplier_name,POPULAR BOOK CO. (M) SDN BHD,AEON SHAH ALAM,0.66,needs_review,0,0,1
 SROIE (real receipts),real,X51006008092,invoice_date,06/03/18,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51006008092,supplier_address,"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",,0.0,missing,0,0,0
@@ -396,10 +399,10 @@ SROIE (real receipts),real,X51005444041,supplier_name,BENS INDEPENDENT GROCER SD
 SROIE (real receipts),real,X51005444041,invoice_date,08/03/18,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005444041,supplier_address,"LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005444041,grand_total,81.00,Total 81.00,0.671,needs_review,0,0,1
-SROIE (real receipts),real,X51005444041,item_description,,Total with GST @ 6% 81.00,0.769,needs_review,0,0,1
+SROIE (real receipts),real,X51005444041,item_description,,Total with GST @ 6% 81.00,0.768,needs_review,0,0,1
 SROIE (real receipts),real,X51005442388,supplier_name,CONTENTO,Bubble ||,0.66,needs_review,0,0,1
-SROIE (real receipts),real,X51005442388,invoice_date,20/03/18,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51005442388,supplier_address,"15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",,0.0,missing,0,0,0
+SROIE (real receipts),real,X51005442388,invoice_date,20/03/18,20/03/18,0.78,needs_review,1,1,1
+SROIE (real receipts),real,X51005442388,supplier_address,"15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",81750 HASAL JOHOR,0.62,needs_review,0,0,1
 SROIE (real receipts),real,X51005442388,grand_total,21.60,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005719889,supplier_name,HENG KEE DELIGHTS BAK KUT TEH.,HENG KEE DELIGHTS BAK KUT TEH.,0.66,needs_review,1,1,1
 SROIE (real receipts),real,X51005719889,invoice_date,04/01/2018,04/01/2018 7:42:10 AM,0.81,needs_review,0,0,1
@@ -426,7 +429,7 @@ SROIE (real receipts),real,X51005719814,supplier_name,TK DIVISION KITCHEN SDN BH
 SROIE (real receipts),real,X51005719814,invoice_date,17/1/2018,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005719814,supplier_address,"19-1. JALAN MALINJA 2, TAMAN BUNGA RAYA, 53100 SETAPAK, KUALA LUMPUR.",,0.0,missing,0,0,0
 SROIE (real receipts),real,X51005719814,grand_total,RM 29.70,RM 29. 70,0.753,needs_review,0,0,1
-SROIE (real receipts),real,X51005719814,item_description,,QTY U/P(RM) DISG(%) Amt (RM),0.742,needs_review,0,0,1
+SROIE (real receipts),real,X51005719814,item_description,,QTY U/P(RM) DISG(%) Amt (RM),0.741,needs_review,0,0,1
 SROIE (real receipts),real,X51005719814,discount,,RM 29.70,0.668,needs_review,0,0,1
 SROIE (real receipts),real,X51006387850,supplier_name,YONG CEN ENTERPRISE,,0.0,missing,0,0,0
 SROIE (real receipts),real,X51006387850,invoice_date,25/04/2017,,0.0,missing,0,0,0
@@ -434,18 +437,20 @@ SROIE (real receipts),real,X51006387850,supplier_address,"9, JALAN SUBANG JASA 3
 SROIE (real receipts),real,X51006387850,grand_total,94.00,102,0.831,auto_accepted,0,0,1
 SROIE (real receipts),real,X51006387850,item_description,,QTY,0.871,auto_accepted,0,0,1
 SROIE (real receipts),real,X51006387850,subtotal,,92.50,0.876,auto_accepted,0,0,1
-SROIE (real receipts),real,X51005442366,supplier_name,TRIPLE SIX POINT ENTERPRISE 666,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51005442366,invoice_date,22-03-2018,,0.0,missing,0,0,0
-SROIE (real receipts),real,X51005442366,supplier_address,NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY,,0.0,missing,0,0,0
+SROIE (real receipts),real,X51005442366,supplier_name,TRIPLE SIX POINT ENTERPRISE 666,Triple Six Point Enterprise 666,0.7,needs_review,1,1,1
+SROIE (real receipts),real,X51005442366,invoice_date,22-03-2018,22-03-2018,0.78,needs_review,1,1,1
+SROIE (real receipts),real,X51005442366,supplier_address,NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY,No 14816 Jalan Permas 4/3 Bandar Baru Permas Jay:,0.62,needs_review,0,1,1
 SROIE (real receipts),real,X51005442366,grand_total,22.60,,0.705,needs_review,0,0,0
 SROIE (real receipts),real,X51005442366,discount,,0.3000),0.857,auto_accepted,0,0,1
+SROIE (real receipts),real,X51005442366,invoice_no,,14816,0.76,needs_review,0,0,1
+SROIE (real receipts),real,X51005442366,item_description,,(Disc:,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_631,supplier_name,Walmart,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_631,supplier_address,25NORTHBRIDGECOMMONSPARKWAY WEAVERVILLENC28787,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_631,invoice_date,10/07/14 10/07/14,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_631,subtotal,19.96,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_631,tax_amount,0.84,7.000 %,0.748,needs_review,0,0,1
 mychen76 (real receipts),real,id_631,grand_total,20.80 20.80 20.80 20.80,19.96,0.831,auto_accepted,0,0,1
-mychen76 (real receipts),real,id_631,quantity,,4.00 १६,0.764,needs_review,0,0,1
+mychen76 (real receipts),real,id_631,quantity,,4.00 १६,0.763,needs_review,0,0,1
 mychen76 (real receipts),real,id_1113,supplier_name,Bollywood IndianRestaurant,Indian Restaurant,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_1113,supplier_address,LangeLeidsedwarsstraat108 1017NNAmsterdam,1017 NW,0.63,needs_review,0,0,1
 mychen76 (real receipts),real,id_1113,invoice_date,22/03/17,,0.0,missing,0,0,0
@@ -457,7 +462,7 @@ mychen76 (real receipts),real,id_55,supplier_address,"1FirstStamfordPlace Stamfo
 mychen76 (real receipts),real,id_55,invoice_date,0ct25'14,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_55,subtotal,38.00,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_55,tax_amount,2.41,,0.804,needs_review,0,0,0
-mychen76 (real receipts),real,id_55,grand_total,40.41,,0.729,needs_review,0,0,0
+mychen76 (real receipts),real,id_55,grand_total,40.41,,0.73,needs_review,0,0,0
 mychen76 (real receipts),real,id_82,supplier_address,"6505FairOaksBlvd Carmichael,CA95608",,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_82,invoice_date,7/18/2016,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_82,subtotal,$0.00,,0.0,missing,0,0,0
@@ -475,35 +480,39 @@ mychen76 (real receipts),real,id_132,invoice_date,Saturday15/04/17,,0.0,missing,
 mychen76 (real receipts),real,id_132,subtotal,51.00,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_132,tax_amount,3.06 3.06,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_132,grand_total,54.05,,0.0,missing,0,0,0
-mychen76 (real receipts),real,id_1165,supplier_address,"SanFrancisco,CA94107 600Embarcadero DelanceyStreet",,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_1165,supplier_address,"SanFrancisco,CA94107 600Embarcadero DelanceyStreet","0, Embarcadero",0.62,needs_review,0,0,1
 mychen76 (real receipts),real,id_1165,invoice_date,"WEDMAY17,2017",,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1165,subtotal,$45.60,,0.876,auto_accepted,0,0,0
 mychen76 (real receipts),real,id_1165,tax_amount,$3.88,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1165,grand_total,$49.48,$49.48,0.83,auto_accepted,1,1,1
+mychen76 (real receipts),real,id_1165,supplier_name,,"""86 ey Street",0.7,needs_review,0,0,1
+mychen76 (real receipts),real,id_1165,item_description,,Times:,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_810,supplier_name,CorrerBakeryCafe#1608,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_810,invoice_date,5/23/2015,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_810,subtotal,7.28,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_810,tax_amount,0.44,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_810,grand_total,7.72 7.72,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1097,supplier_name,GauchoGrill,th al),0.66,needs_review,0,0,1
-mychen76 (real receipts),real,id_1097,supplier_address,OneNorthBroadway WhitePlainsNY10601,,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_1097,supplier_address,OneNorthBroadway WhitePlainsNY10601,"al, (श4043!",0.62,needs_review,0,0,1
 mychen76 (real receipts),real,id_1097,invoice_date,10/16/15,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1097,subtotal,250.00 250.00,,0.876,auto_accepted,0,0,0
 mychen76 (real receipts),real,id_1097,tax_amount,20.94,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1097,grand_total,270.94,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_70,supplier_name,Walgreens,to serve you to,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_70,grand_total,.00,,0.674,needs_review,0,0,0
+mychen76 (real receipts),real,id_70,item_description,,NAB RITZ BTS,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_818,supplier_name,ConservatoryRestaurant,Conserv i tory Restaurant,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_818,supplier_address,CrownMelbourneLtd.TaxInvoice,own Melbourne Utd. Tax [0५01,0.63,needs_review,0,0,1
 mychen76 (real receipts),real,id_818,invoice_date,30DEC'17,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_818,subtotal,$137.00,,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_818,item_description,,SODEC IT,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_458,invoice_date,09/07/2017,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_458,subtotal,$35.94,AL,0.728,needs_review,0,0,1
 mychen76 (real receipts),real,id_458,tax_amount,$2.38 $0.06,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_458,grand_total,$38.38,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_458,supplier_name,,HULL YUN,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_458,invoice_no,,$38 .38,0.65,needs_review,0,0,1
-mychen76 (real receipts),real,id_458,supplier_address,,using Cartwheel !,0.648,needs_review,0,0,1
+mychen76 (real receipts),real,id_458,supplier_address,,using Cartwheel !,0.655,needs_review,0,0,1
 mychen76 (real receipts),real,id_1069,supplier_name,IKEA IKEANORTHLAKES,IKEA NORTH LAKES,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_1069,supplier_address,"3NorthLakesDrive,NorthLakes","3 North Lakes Drive, 84006270757, North Lakes",0.63,needs_review,0,0,1
 mychen76 (real receipts),real,id_1069,grand_total,,0.92,0.833,auto_accepted,0,0,1
@@ -517,15 +526,17 @@ mychen76 (real receipts),real,id_230,supplier_address,VIAPONTEVETERO14MILANO,ZEN
 mychen76 (real receipts),real,id_230,invoice_date,19/04/13,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_230,grand_total,"65,00 65,00","64,00",0.711,needs_review,0,0,1
 mychen76 (real receipts),real,id_230,supplier_name,,WASABI RESTAUSAN!,0.66,needs_review,0,0,1
-mychen76 (real receipts),real,id_68,supplier_name,IGA IGALEFEBVREETFILLES,,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_68,supplier_name,IGA IGALEFEBVREETFILLES,wt A jeu hy ~~),0.7,needs_review,0,0,1
 mychen76 (real receipts),real,id_68,subtotal,$16.52,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_68,tax_amount,$0.00,,0.0,missing,0,0,0
-mychen76 (real receipts),real,id_68,grand_total,$16.52,,0.666,needs_review,0,0,0
+mychen76 (real receipts),real,id_68,grand_total,$16.52,,0.665,needs_review,0,0,0
+mychen76 (real receipts),real,id_68,item_description,,NATU BOIS SOYA,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_64,supplier_name,LaLepia,Tisch §,0.66,needs_review,0,0,1
-mychen76 (real receipts),real,id_64,supplier_address,MarburgerStr.2 10789Berlin,,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_64,supplier_address,MarburgerStr.2 10789Berlin,10789 Berlin,0.62,needs_review,0,0,1
 mychen76 (real receipts),real,id_64,subtotal,52.27,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_64,tax_amount,9.93,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_64,grand_total,62.20 62.20,,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_64,item_description,,Wetto,0.6,needs_review,0,0,1
 mychen76 (real receipts),real,id_1080,supplier_name,GUCCI,<> tC Cyl,0.66,needs_review,0,0,1
 mychen76 (real receipts),real,id_1080,subtotal,(285.00) 285.00,,0.793,needs_review,0,0,0
 mychen76 (real receipts),real,id_1080,tax_amount,(24.58) (24.58) 13.18 11.40,है 4,0.802,needs_review,0,0,1
@@ -534,6 +545,8 @@ mychen76 (real receipts),real,id_1310,supplier_name,LIONCITYSTORE,LION CITY STOR
 mychen76 (real receipts),real,id_1310,supplier_address,"#BI-02/03,LUCKYPLAZA 304,ORCHARDRD, SINGAPORE238863","#51-02/03, LUCKY PLAZA",0.63,needs_review,0,0,1
 mychen76 (real receipts),real,id_1310,invoice_date,27/03/2016,,0.0,missing,0,0,0
 mychen76 (real receipts),real,id_1310,grand_total,"1,050.00",,0.0,missing,0,0,0
+mychen76 (real receipts),real,id_1310,invoice_no,,065072001,0.76,needs_review,0,0,1
+mychen76 (real receipts),real,id_1310,item_description,,& Time:,0.6,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00795,invoice_no,202526/00137,202526/001:,0.81,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00795,invoice_date,2025-05-28,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00795,supplier_name,Bharat Enterprises,BHARAT ENTERPRISES,0.66,needs_review,1,1,1
@@ -543,13 +556,13 @@ Indian GST (synthetic),photo,syn_0_00795,buyer_name,Sri Industries,28/05/2025,0.
 Indian GST (synthetic),photo,syn_0_00795,buyer_gstin,36JMEPV5378H9Z0,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00795,buyer_address,"315, MG Road, Warangal - 508044",,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00795,taxable_value,17244.4,"Rs. 17,244.40",0.897,auto_accepted,1,1,1
-Indian GST (synthetic),photo,syn_0_00795,grand_total,18775.0,"के, हि 18,775.00",0.834,auto_accepted,0,0,1
+Indian GST (synthetic),photo,syn_0_00795,grand_total,18775.0,"के, हि 18,775.00",0.833,auto_accepted,0,0,1
 Indian GST (synthetic),photo,syn_0_00795,cgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00795,sgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00795,igst_amount,1531.04,,0.0,missing,0,0,0
-Indian GST (synthetic),photo,syn_0_00795,item_description,,HSN/SAC,0.901,auto_accepted,0,0,1
+Indian GST (synthetic),photo,syn_0_00795,item_description,,HSN/SAC,0.9,auto_accepted,0,0,1
 Indian GST (synthetic),photo,syn_0_00795,amount,,Rupes es Eighteen,0.664,needs_review,0,0,1
-Indian GST (synthetic),scan,syn_0_01468,invoice_no,202526/04387,202526/04387 26-02-26,0.774,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_01468,invoice_no,202526/04387,202526/04387 26-02-26,0.775,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01468,invoice_date,2026-02-26,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01468,supplier_name,Navkar Industries,NAVKAR INDUSTRIES,0.66,needs_review,1,1,1
 Indian GST (synthetic),scan,syn_0_01468,supplier_gstin,29JDPFC5852R1ZZ,290DPFC5852R122Z,0.873,auto_accepted,0,0,1
@@ -563,7 +576,7 @@ Indian GST (synthetic),scan,syn_0_01468,sgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01468,igst_amount,8473.11,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01468,item_description,,Amount,0.866,auto_accepted,0,0,1
 Indian GST (synthetic),scan,syn_0_01468,igst_rate,,8473.11,0.776,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_00478,invoice_no,INV/26-27/0576,INV/26-27/0576 02/07/2026,0.775,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_00478,invoice_no,INV/26-27/0576,INV/26-27/0576 02/07/2026,0.776,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00478,invoice_date,2026-07-02,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00478,supplier_name,Lakshmi Enterprises,LAKSHMI ENTERPRISES,0.66,needs_review,1,1,1
 Indian GST (synthetic),clean,syn_0_00478,supplier_gstin,33WJOFY2849Z9ZC,33WJOFY2849Z9ZC,0.874,auto_accepted,1,1,1
@@ -592,7 +605,7 @@ Indian GST (synthetic),scan,syn_0_00807,sgst_amount,14173.4,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_00807,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_00807,cgst_rate,,"Rs. 14,173.40",0.78,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_00807,sgst_rate,,"Rs. 14,173.40",0.805,needs_review,0,0,1
-Indian GST (synthetic),scan,syn_0_00807,amount,,Rupees One,0.665,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_00807,amount,,Rupees One,0.664,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01505,invoice_no,GST-3306,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01505,invoice_date,2025-09-12,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01505,supplier_name,Lakshmi & Sons,LOT ees,0.66,needs_review,0,0,1
@@ -609,7 +622,7 @@ Indian GST (synthetic),scan,syn_0_01505,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01505,cgst_rate,,"Rs. 10,039.97",0.78,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01505,sgst_rate,,"Rs. 10,039.97",0.805,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01505,amount,,Rupees One Lakh Sixty Seven Thousand Nine Hundred Fifty Two Only,0.663,needs_review,0,0,1
-Indian GST (synthetic),scan,syn_0_01279,invoice_no,INV/25-26/1397,INV/25-26/1397 10=05=25',0.774,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_01279,invoice_no,INV/25-26/1397,INV/25-26/1397 10=05=25',0.775,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01279,invoice_date,2025-05-10,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01279,supplier_name,Om Stores,OM STORES,0.66,needs_review,1,1,1
 Indian GST (synthetic),scan,syn_0_01279,supplier_gstin,29KNUCR9314E1ZT,29KNUCR9314E12T,0.873,auto_accepted,0,0,1
@@ -639,19 +652,19 @@ Indian GST (synthetic),photo,syn_0_01143,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,invoice_no,INV/25-26/1578,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,invoice_date,2026-02-19,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,supplier_name,Lakshmi Marketing LLP,,0.0,missing,0,0,0
-Indian GST (synthetic),scan,syn_0_01432,supplier_gstin,08XNVCW2766X9Z1,08XNVCW2766X9Z1,0.874,auto_accepted,1,1,1
+Indian GST (synthetic),scan,syn_0_01432,supplier_gstin,08XNVCW2766X9Z1,08XNVCW2766X9Z1,0.873,auto_accepted,1,1,1
 Indian GST (synthetic),scan,syn_0_01432,supplier_address,"128, Main Bazaar, Jaipur - 302055",,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,buyer_name,Lakshmi Corporation LLP,Invoice No.: INV/25-26/1578,0.81,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01432,buyer_gstin,08AAACY7852A1ZC,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,buyer_address,"281, Main Bazaar, Udaipur - 308041",,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,taxable_value,86659.68,"Rs. 86,659.68",0.897,auto_accepted,1,1,1
-Indian GST (synthetic),scan,syn_0_01432,grand_total,102235.0,"Rs, 1,02,235.00",0.904,auto_accepted,0,0,1
+Indian GST (synthetic),scan,syn_0_01432,grand_total,102235.0,"Rs, 1,02,235.00",0.903,auto_accepted,0,0,1
 Indian GST (synthetic),scan,syn_0_01432,cgst_amount,7787.67,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,sgst_amount,7787.67,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01432,cgst_rate,,"Rs. 7,787.67",0.78,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01432,sgst_rate,,"Rs. 7,787.67",0.805,needs_review,0,0,1
-Indian GST (synthetic),scan,syn_0_01432,amount,,Rupees One Lakh Two Thousand Two Hundred Thirty Five Only,0.666,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_01432,amount,,Rupees One Lakh Two Thousand Two Hundred Thirty Five Only,0.665,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00083,invoice_no,202526/00152,01-04-2025,0.775,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00083,invoice_date,2025-04-01,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00083,supplier_name,Ganesh Agencies,,0.0,missing,0,0,0
@@ -683,7 +696,7 @@ Indian GST (synthetic),photo,syn_0_01956,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01581,invoice_no,INV/26-27/1939,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01581,invoice_date,2026-06-13,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01581,supplier_name,Krishna Industries,Consulting Services,0.66,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_01581,supplier_gstin,24IKIFG7688D1ZD,24IKIFG7688D1ZD,0.875,auto_accepted,1,1,1
+Indian GST (synthetic),clean,syn_0_01581,supplier_gstin,24IKIFG7688D1ZD,24IKIFG7688D1ZD,0.874,auto_accepted,1,1,1
 Indian GST (synthetic),clean,syn_0_01581,supplier_address,"420, APMC Yard, Surat - 365049",,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01581,buyer_name,Ganesh Marketing,Invoice No.: INV/26-27/1939,0.81,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_01581,buyer_gstin,24SYBFD8871V1ZP,,0.0,missing,0,0,0
@@ -699,7 +712,7 @@ Indian GST (synthetic),clean,syn_0_01581,amount,,Rupees Ninety Four Thousand Two
 Indian GST (synthetic),clean,syn_0_01326,invoice_no,4104,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,invoice_date,2025-06-29,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,supplier_name,Sahyadri Marketing,,0.0,missing,0,0,0
-Indian GST (synthetic),clean,syn_0_01326,supplier_gstin,09FCBCY9628N4Z4,09FCBCY9628N4Z4,0.874,auto_accepted,1,1,1
+Indian GST (synthetic),clean,syn_0_01326,supplier_gstin,09FCBCY9628N4Z4,09FCBCY9628N4Z4,0.873,auto_accepted,1,1,1
 Indian GST (synthetic),clean,syn_0_01326,supplier_address,"30, Nehru Street, Lucknow - 208045",,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,buyer_name,Vinayaka Enterprises,Invoice No.: 4104,0.81,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_01326,buyer_gstin,27KLPFF2663M1ZX,,0.0,missing,0,0,0
@@ -710,13 +723,13 @@ Indian GST (synthetic),clean,syn_0_01326,cgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,sgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,igst_amount,55081.91,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01326,igst_rate,,"Rs. 55,081.91",0.776,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_01326,amount,,Rupees Three Lakh Sixty Two Thousand Four Hundred Seventy Two Only,0.666,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_01023,invoice_no,2853,14 Sep 2025,0.752,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_01326,amount,,Rupees Three Lakh Sixty Two Thousand Four Hundred Seventy Two Only,0.665,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_01023,invoice_no,2853,14 Sep 2025,0.751,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_01023,invoice_date,2025-09-14,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,supplier_name,Annapurna Suppliers,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,supplier_gstin,09BCMCT3731V1Z5,09BCMCT3731V1Z5,0.875,auto_accepted,1,1,1
 Indian GST (synthetic),clean,syn_0_01023,supplier_address,"213, Market Yard, Kanpur - 226050",,0.0,missing,0,0,0
-Indian GST (synthetic),clean,syn_0_01023,buyer_name,Navkar Suppliers,Invoice No. 2853,0.874,auto_accepted,0,0,1
+Indian GST (synthetic),clean,syn_0_01023,buyer_name,Navkar Suppliers,Invoice No. 2853,0.873,auto_accepted,0,0,1
 Indian GST (synthetic),clean,syn_0_01023,buyer_gstin,32WUOCB5624S1ZC,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,buyer_address,"7, Market Yard, Thiruvananthapuram - 678056",,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,taxable_value,5395.25,"Rs. 5,395. 25",0.897,auto_accepted,1,1,1
@@ -724,23 +737,23 @@ Indian GST (synthetic),clean,syn_0_01023,grand_total,6309.0,"Rs. 6,309. 00",0.90
 Indian GST (synthetic),clean,syn_0_01023,cgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,sgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01023,igst_amount,913.95,,0.0,missing,0,0,0
-Indian GST (synthetic),clean,syn_0_01023,amount,,Rupees Six Thousand Three Hundred Nine Only,0.665,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_01023,amount,,Rupees Six Thousand Three Hundred Nine Only,0.664,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00896,invoice_no,TI-1105,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,invoice_date,2026-01-18,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,supplier_name,Ganesh Traders LLP,,0.0,missing,0,0,0
-Indian GST (synthetic),clean,syn_0_00896,supplier_gstin,24MGVCC8941I2ZD,24MGVCC894112ZD,0.874,auto_accepted,0,0,1
+Indian GST (synthetic),clean,syn_0_00896,supplier_gstin,24MGVCC8941I2ZD,24MGVCC894112ZD,0.873,auto_accepted,0,0,1
 Indian GST (synthetic),clean,syn_0_00896,supplier_address,"60, Main Bazaar, Ahmedabad - 360049",,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,buyer_name,Navkar Stores,Invoice No.: TI-1105,0.81,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00896,buyer_gstin,24UBYPY0864X9Z8,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,buyer_address,"163, Station Road, Ahmedabad - 380074",,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,taxable_value,36652.04,"Rs. 36,652.04",0.897,auto_accepted,1,1,1
-Indian GST (synthetic),clean,syn_0_00896,grand_total,42342.0,"Rs. 42,342.00",0.904,auto_accepted,1,1,1
+Indian GST (synthetic),clean,syn_0_00896,grand_total,42342.0,"Rs. 42,342.00",0.903,auto_accepted,1,1,1
 Indian GST (synthetic),clean,syn_0_00896,cgst_amount,2844.76,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,sgst_amount,2844.76,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00896,cgst_rate,,"Rs. 2,844.76",0.78,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00896,sgst_rate,,"Rs. 2,844.76",0.805,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_00896,amount,,Rupees Forty Two Thousand Three Hundred Forty Two Only,0.665,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_00896,amount,,Rupees Forty Two Thousand Three Hundred Forty Two Only,0.664,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00770,invoice_no,202627/01462,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00770,invoice_date,2026-07-06,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00770,supplier_name,Om Distributors Private Limited,,0.0,missing,0,0,0
@@ -756,8 +769,8 @@ Indian GST (synthetic),clean,syn_0_00770,sgst_amount,18773.34,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00770,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_00770,cgst_rate,,"Rs. 18,773.34",0.78,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_00770,sgst_rate,,"Rs. 18,773.34",0.805,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_00770,amount,,Rupees Two Lakh Forty Six Thousand One Hundred Thirty Nine Only,0.667,needs_review,0,0,1
-Indian GST (synthetic),clean,syn_0_01147,invoice_no,202627/02101,202627/02101 02/05/2026,0.774,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_00770,amount,,Rupees Two Lakh Forty Six Thousand One Hundred Thirty Nine Only,0.666,needs_review,0,0,1
+Indian GST (synthetic),clean,syn_0_01147,invoice_no,202627/02101,202627/02101 02/05/2026,0.775,needs_review,0,0,1
 Indian GST (synthetic),clean,syn_0_01147,invoice_date,2026-05-02,,0.0,missing,0,0,0
 Indian GST (synthetic),clean,syn_0_01147,supplier_name,Sahyadri & Sons,SAHYADRI & SONS,0.66,needs_review,1,1,1
 Indian GST (synthetic),clean,syn_0_01147,supplier_gstin,36HWSPF8124B9Z6,36HWSPF8124B9Z6,0.873,auto_accepted,1,1,1
@@ -784,7 +797,7 @@ Indian GST (synthetic),photo,syn_0_01834,grand_total,107700.0,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01834,cgst_amount,7117.69,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01834,sgst_amount,7117.69,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01834,igst_amount,0.0,,0.0,missing,0,0,0
-Indian GST (synthetic),scan,syn_0_01905,invoice_no,202627/04185,202627/04185 12-09-26,0.774,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_01905,invoice_no,202627/04185,202627/04185 12-09-26,0.775,needs_review,0,0,1
 Indian GST (synthetic),scan,syn_0_01905,invoice_date,2026-09-12,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01905,supplier_name,Vinayaka Marketing,VINAYAKA MARKETING,0.66,needs_review,1,1,1
 Indian GST (synthetic),scan,syn_0_01905,supplier_gstin,07MECFO0938I1ZQ,07MECFO09381129,0.873,auto_accepted,0,0,1
@@ -813,16 +826,16 @@ Indian GST (synthetic),scan,syn_0_01065,cgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01065,sgst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01065,igst_amount,12692.08,,0.0,missing,0,0,0
 Indian GST (synthetic),scan,syn_0_01065,hsn_code,,si),0.774,needs_review,0,0,1
-Indian GST (synthetic),scan,syn_0_01065,amount,,Rupees Ninety Thousand Five Hundred Sixty Three Only,0.665,needs_review,0,0,1
+Indian GST (synthetic),scan,syn_0_01065,amount,,Rupees Ninety Thousand Five Hundred Sixty Three Only,0.664,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_01458,invoice_no,ST-3447,,0.863,auto_accepted,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,invoice_date,2025-08-24,,0.0,missing,0,0,0
-Indian GST (synthetic),photo,syn_0_01458,supplier_name,Om Corporation Pvt Ltd,0,0.676,needs_review,0,0,1
+Indian GST (synthetic),photo,syn_0_01458,supplier_name,Om Corporation Pvt Ltd,0,0.677,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_01458,supplier_gstin,19OXYCX1820A9Z9,19OXYCX1820A9Z9,0.872,auto_accepted,1,1,1
 Indian GST (synthetic),photo,syn_0_01458,supplier_address,"337, Industrial Area Phase 2, Kolkata - 713040",,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,buyer_name,Bharat Marketing Private Limited,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,buyer_gstin,19QPPCP3997N1ZV,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,taxable_value,128628.0,,0.897,auto_accepted,0,0,0
-Indian GST (synthetic),photo,syn_0_01458,grand_total,155275.0,,0.83,auto_accepted,0,0,0
+Indian GST (synthetic),photo,syn_0_01458,grand_total,155275.0,,0.831,auto_accepted,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,cgst_amount,13323.52,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,sgst_amount,13323.52,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01458,igst_amount,0.0,,0.0,missing,0,0,0
@@ -859,12 +872,12 @@ Indian GST (synthetic),photo,syn_0_00792,igst_amount,0.0,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00792,quantity,,"Sr,",0.75,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00792,item_description,,"Rate Taxable este, cost sost",0.801,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00792,amount,,Rupeés Fifty Seven Thousand Six Hundred Fifty seven only,0.664,needs_review,0,0,1
-Indian GST (synthetic),photo,syn_0_00769,invoice_no,202627/02235,§,0.75,needs_review,0,0,1
+Indian GST (synthetic),photo,syn_0_00769,invoice_no,202627/02235,§,0.749,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00769,invoice_date,2026-06-05,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00769,supplier_name,Shree Distributors Private Limited,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00769,supplier_gstin,27LFVCS9284M1ZH,27LFVCS9284M1ZH,0.874,auto_accepted,1,1,1
 Indian GST (synthetic),photo,syn_0_00769,supplier_address,"47, Nehru Street, Nagpur - 409010",$205 1 Pcs 820.00 820.00 5 (2050,0.63,needs_review,0,0,1
-Indian GST (synthetic),photo,syn_0_00769,buyer_name,Krishna Traders,Invoice No.: 202627/02235,0.818,needs_review,0,0,1
+Indian GST (synthetic),photo,syn_0_00769,buyer_name,Krishna Traders,Invoice No.: 202627/02235,0.817,needs_review,0,0,1
 Indian GST (synthetic),photo,syn_0_00769,buyer_gstin,27LOGCK0795N1ZT,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00769,buyer_address,"93, Gandhi Nagar, Mumbai - 438026",,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_00769,taxable_value,169695.4,"Rs. 1,69,695.40",0.897,auto_accepted,1,1,1
@@ -881,7 +894,7 @@ Indian GST (synthetic),photo,syn_0_01257,buyer_name,Kaveri Corporation,,0.0,miss
 Indian GST (synthetic),photo,syn_0_01257,buyer_gstin,29HDWPO7098G1ZA,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01257,buyer_address,"129, Station Road, Bengaluru - 582056",,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01257,taxable_value,896267.0,Rs.,0.897,auto_accepted,0,0,1
-Indian GST (synthetic),photo,syn_0_01257,grand_total,1057569.0,"Rs. 10,57,569.00",0.905,auto_accepted,1,1,1
+Indian GST (synthetic),photo,syn_0_01257,grand_total,1057569.0,"Rs. 10,57,569.00",0.904,auto_accepted,1,1,1
 Indian GST (synthetic),photo,syn_0_01257,cgst_amount,80650.9,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01257,sgst_amount,80650.9,,0.0,missing,0,0,0
 Indian GST (synthetic),photo,syn_0_01257,igst_amount,0.0,,0.0,missing,0,0,0

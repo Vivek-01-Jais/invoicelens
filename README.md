@@ -82,9 +82,9 @@ Open `http://localhost:5173`. Without Supabase credentials the app saves to
   Leakage-audited: variant split **0.9298**, unseen-wording grouped CV **0.5594 ± 0.0316**.
 - `backend/experiments/real_invoice_accuracy.py` + `notebooks/real_invoice_accuracy.ipynb` —
   full OCR-to-field pipeline on **100 unseen images / 784 gold values**:
-  strict recall **0.1747**, lenient **0.1849**, precision **0.3444**, auto-accept precision
+  strict recall **0.1798**, lenient **0.1926**, precision **0.3363**, auto-accept precision
   **0.5191** (on real labelled invoices: 0.268 recall / 0.528 precision / 93% auto-accept
-  precision). Both views are reported honestly; human review is core to the product.
+  precision). A receipt entity path for unlabelled bills lifted SROIE recall 8% -> 14%. Both views are reported honestly; human review is core to the product.
   Low-quality photos (mean OCR confidence <55%) return no guessed fields and a retake-photo
   warning rather than a table of wrong values.
 

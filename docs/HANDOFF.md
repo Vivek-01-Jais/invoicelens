@@ -54,9 +54,10 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 | Results CSV | VERIFIED | `backend/experiments/results/model_comparison.csv` refreshed 2026-12-30 (canonical, 9 rows × 14 cols, unseen_*/variant_* metrics); stale `_latest` and timestamped CSVs deleted (F69) |
 | Frontend v2 (`frontend/src/*`, `docs/FRONTEND_DESIGN.md`) | VERIFIED | 4-page sidebar shell, dashboard KPIs/donut/bars, review filters + manual column assignment + raw OCR viewer, history search/filter/delete, analytics monthly/top invoices, `?page=` deep links; build 32 modules, 0 errors; 5 headless screenshots checked (F71/F73) |
 | Feature endpoints (`main.py`, `store.py`, `schemas.py`) | VERIFIED | `/api/invoices/demo` (default `header_name_invoice.png`), `/api/samples/{name}`, `/api/schema/columns` (30), `DELETE /api/invoices/{id}`; `field_details` persisted; confirmed-only spend analytics (F72) |
-| Real-invoice accuracy harness + visual notebook | VERIFIED | `experiments/real_invoice_accuracy.py` on 100 real/synthetic images (784 gold values): strict recall 0.1747, lenient 0.1849, precision 0.3444, auto-accept precision 0.5191; Sparrow 0.268/0.528/auto 28/30; notebook `notebooks/real_invoice_accuracy.ipynb` 17 cells, 4 charts, 0 errors, numbers synced (F75/F77/F80/F81) |
+| Real-invoice accuracy harness + visual notebook | VERIFIED | `experiments/real_invoice_accuracy.py` on 100 real/synthetic images (784 gold values): strict recall 0.1798, lenient 0.1926, precision 0.3363, auto-accept precision 0.5191; Sparrow 0.268/0.528/auto 28/30; notebook `notebooks/real_invoice_accuracy.ipynb` 17 cells, 4 charts, 0 errors, numbers synced (F75/F77/F80/F81/F84) |
 | OCR safety guards + illumination preprocessing | VERIFIED | illumination normalisation + CLAHE; adaptive Tesseract PSM 6/11 selection (higher-confidence reading); layout garbage/table-header filter; long-line partial/ML block; multi-value auto-accept guard; duplicate canonical -> unmapped; low-quality guard returns 0 fields + retake warning; smoke 9/9, owner's low-light photo 25/36 junk rows -> 0 fields + warning (F76/F78/F80/F81) |
 | RAG vendor templates, Supabase schema, Docker/Render/Vercel configs | VERIFIED | files + docs |
+| Receipt entity path (`app/receipts.py`) | VERIFIED | needs_review hints (<=0.80) for unlabelled bills; SROIE recall 0.080->0.140; overall strict 0.1798 / lenient 0.1926 / precision 0.3363 / auto-accept 0.5191; smoke 9/9 (F84) |
 | Supabase backend readiness | VERIFIED (local stub) | `database/schema.sql` matches `store.py` (JSONB invoices); `rag.py` persists vendor_templates in Supabase with local fallback; full save/patch/spend/template/delete round trip against a local PostgREST stub OK; awaiting live Supabase URL + service_role key (F83) |
 | Submission deliverables | VERIFIED | `InvoiceLens_Presentation.pptx` (6 slides, all 5 mail sections + quantified findings), `docs/InvoiceLens_Report.docx` (5 sections + appendix, 5 tables, 2 figures), `docs/figures/`; public GitHub repo `https://github.com/Vivek-01-Jais/invoicelens` pushed via Windows Credential Manager auth (F82) |
 | Docs: FACTS (F1–F82), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–35) | VERIFIED | files in `docs/` |
@@ -67,7 +68,7 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 
 - **B1** 30-column schema still labelled DRAFT (owner accepted; refine aliases in docs first).
 - **B5 RESOLVED** Field-level accuracy on real/synthetic images measured on 100 documents / 784
-  gold values (F81): 0.1849 lenient recall, 0.3444 precision overall; 0.268 recall / 0.528
+  gold values (F84): 0.1926 lenient recall, 0.3363 precision overall; 0.268 recall / 0.528
   precision / 93% auto-accept precision on real labelled invoices (Sparrow). Report both this and
   label-classifier scores (0.9298 variant / 0.5594 unseen wording) — never one without the other.
 - **B7** Not deployed live yet (Vercel + Render + Supabase config ready).

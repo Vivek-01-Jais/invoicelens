@@ -13,6 +13,7 @@ from .ocr_engine import get_provider
 from .layout import (pair_key_values, guess_supplier, guess_address,
                      drop_repeated_name, NAME_HINT_CONF, ADDRESS_HINT_CONF)
 from .matcher import map_fields
+from .receipts import extract_receipt_fields
 from .schema import SCHEMA
 from .validator import validate
 from . import rag, store
@@ -81,7 +82,15 @@ def _process_image(image_bytes: bytes) -> dict:
         priors = rag.priors_from(templates, vendor_hint)
         fields = map_fields(pairs, priors)
 
+        # Unlabelled receipts have <=2 label-driven fields: add layout/regex entities as
+        # needs_review hints (never auto-accepted), so restaurant/store bills are still usable.
+        if sum(1 for f in fields if f.canonical) <= 2:
+            fields += extract_receipt_fields(words, pairs,
+                                             {f.canonical for f in fields if f.canonical})
+
         field_map = {f.canonical: f.raw_value for f in fields if f.canonical}
+        if vendor_hint == "unknown" and field_map.get("supplier_name"):
+            vendor_hint = str(field_map["supplier_name"])
         record = InvoiceRecord(
             id=str(uuid.uuid4()), vendor=vendor_hint,
             fields=field_map, warnings=validate(field_map),
