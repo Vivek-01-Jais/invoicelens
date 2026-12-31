@@ -21,12 +21,13 @@ class PytesseractProvider(OCRProvider):
             import pytesseract
             pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
 
-    def extract(self, image) -> List[Word]:
+    @staticmethod
+    def _read_psm(image, psm: int) -> tuple[List[Word], float]:
         import pytesseract
         from pytesseract import Output
 
         data = pytesseract.image_to_data(
-            image, lang=TESSERACT_LANG, output_type=Output.DICT, config="--psm 6"
+            image, lang=TESSERACT_LANG, output_type=Output.DICT, config=f"--psm {psm}"
         )
         words = []
         for i, text in enumerate(data["text"]):
@@ -42,7 +43,18 @@ class PytesseractProvider(OCRProvider):
                     w=float(data["width"][i]), h=float(data["height"][i]),
                     conf=conf,
                 ))
-        return words
+        mean_conf = sum(w.conf for w in words) / len(words) if words else 0.0
+        return words, mean_conf
+
+    def extract(self, image) -> List[Word]:
+        # PSM 6 = one uniform block of text (best for clean invoices);
+        # PSM 11 = sparse text (better for noisy/low-light bills). Try both and keep the
+        # higher-confidence reading - no extra model or dependency, only ~1 extra OCR pass.
+        words6, conf6 = self._read_psm(image, 6)
+        if conf6 >= 95:
+            return words6
+        words11, conf11 = self._read_psm(image, 11)
+        return words11 if conf11 > conf6 else words6
 
 
 class PaddleOCRProvider(OCRProvider):

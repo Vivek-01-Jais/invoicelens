@@ -21,8 +21,8 @@
 | Results CSV | `backend/experiments/results/model_comparison.csv` refreshed 2026-12-30 (canonical, 9 rows × 14 cols, unseen_*/variant_*); stale copies deleted | F69 |
 | Frontend v2 | Dark sidebar shell + Dashboard/Upload/History/Analytics, inline SVG icons, KPIs, charts, review filters + manual column assignment + raw OCR viewer, history search/filter/delete, sample-invoice demo, `?page=` links; plain CSS only; build 32 modules, 0 errors, 5 screenshots checked | F71/F73 |
 | Feature endpoints | `POST /api/invoices/demo`, `GET /api/samples/{name}`, `GET /api/schema/columns` (30), `DELETE /api/invoices/{id}`; `field_details` persisted; confirmed-only spend analytics | F72 |
-| Real-invoice accuracy harness | 100 images / 784 gold values: strict recall 0.1684, lenient 0.1735, precision 0.3434, auto-accept precision 0.5041; Sparrow 0.268/0.547/auto 28/35; + visual notebook (17 cells, 4 charts) | F75/F77/F80 |
-| OCR safety guards | Illumination normalisation + CLAHE; garbage/table-header filter, long-line partial+ML block, multi-value auto-accept block, duplicate canonical -> unmapped, low-quality guard (0 fields + retake warning); smoke 9/9 | F76/F78/F80 |
+| Real-invoice accuracy harness | 100 images / 784 gold values: strict recall 0.1747, lenient 0.1849, precision 0.3444, auto-accept precision 0.5191; Sparrow 0.268/0.528/auto 28/30; + visual notebook (17 cells, 4 charts) | F75/F77/F80/F81 |
+| OCR safety guards | Illumination normalisation + CLAHE; adaptive Tesseract PSM 6/11; garbage/table-header filter, long-line partial+ML block, multi-value auto-accept block, duplicate canonical -> unmapped, low-quality guard (0 fields + retake warning); smoke 9/9 | F76/F78/F80/F81 |
 | RAG | vendor templates learned from confirmed records | code + docs |
 | Backend API | health, upload, demo, list, get, patch, confirm, delete, analytics — all 200 over HTTP | F50/F72 |
 | Storage | Supabase schema.sql + local JSON fallback | files |
@@ -68,9 +68,9 @@
 - Label-classifier accuracy: **0.9298 variant split** (same wording family + typos on both sides)
   and **0.5594 ± 0.0316 grouped 5-fold CV by base wording** (new wordings) both measure **label
   classification only** (label text → column).
-- Full-pipeline field accuracy on 100 images / 784 gold values: **0.1684 strict / 0.1735 lenient
-  recall, 0.3434 precision**; on real labelled invoices (Sparrow) **0.268 recall / 0.547 precision /
-  80% auto-accept precision**. Unlabelled receipts (~1–7%), line-item vs total tax ambiguity and
+- Full-pipeline field accuracy on 100 images / 784 gold values: **0.1747 strict / 0.1849 lenient
+  recall, 0.3444 precision**; on real labelled invoices (Sparrow) **0.268 recall / 0.528 precision /
+  93% auto-accept precision**. Unlabelled receipts (~1–7%), line-item vs total tax ambiguity and
   low-light phone photos are the main gaps; low-quality photos now return 0 fields + a retake
   warning instead of junk. Report all three views honestly — human review is core.
 - Vocabulary is small: 160 base wordings, only 27 from real data. A new vendor wording is often
