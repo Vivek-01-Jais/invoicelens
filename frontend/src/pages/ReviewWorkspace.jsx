@@ -158,9 +158,10 @@ export default function ReviewWorkspace({
           </div>
           <div className="btn-row">
             <button className="btn light" onClick={onNew}><Icon name="plus" size={16} /> New invoice</button>
-            <button className="btn primary" onClick={onConfirm} disabled={busy || isConfirmed}>
+            <button className="btn primary" onClick={onConfirm}
+                    disabled={busy || isConfirmed || details.length === 0}>
               {busy ? <span className="spinner" /> : <Icon name="check" size={17} />}
-              {isConfirmed ? 'Confirmed ✓' : busy ? 'Saving…' : 'Confirm & save'}
+              {details.length === 0 ? 'Nothing to confirm' : isConfirmed ? 'Confirmed ✓' : busy ? 'Saving…' : 'Confirm & save'}
             </button>
           </div>
         </div>

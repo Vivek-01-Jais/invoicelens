@@ -44,8 +44,8 @@ def preprocess(image_bytes: bytes) -> np.ndarray:
 
     gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     gray = _deskew(gray)
-    gray = cv2.fastNlMeansDenoising(gray, h=10)
-    # Adaptive threshold handles uneven lighting from phone cameras.
-    out = cv2.adaptiveThreshold(gray, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
-                                cv2.THRESH_BINARY, 31, 11)
-    return out
+    # Divide by a heavily blurred background to remove uneven phone-lighting/shadows,
+    # then CLAHE lifts local contrast without the harsh text loss of adaptive threshold.
+    background = cv2.GaussianBlur(gray, (0, 0), 35)
+    normalised = cv2.divide(gray, background, scale=220)
+    return cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8)).apply(normalised)

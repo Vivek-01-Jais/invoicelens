@@ -38,15 +38,19 @@ def _process_image(image_bytes: bytes) -> dict:
     try:
         image = preprocess(image_bytes)
         words = get_provider().extract(image)
-        # Honest image-quality check: warn before showing a table full of OCR guesses.
+        # Honest image-quality guard: a blurry/dark photo produces mostly garbage OCR.
+        # Refuse to guess fields instead of filling the review table with wrong values.
         mean_ocr_conf = sum(w.conf for w in words) / len(words) if words else 0.0
         usable_words = sum(1 for w in words if sum(ch.isalnum() for ch in w.text) >= 2)
-        quality_warnings = []
         if mean_ocr_conf < 55 or usable_words < 12:
-            quality_warnings.append(
-                f"Low OCR quality ({mean_ocr_conf:.0f}% mean word confidence, "
-                f"{usable_words} usable words) - retake the photo in bright, even light "
-                f"with the whole bill in frame")
+            return InvoiceRecord(
+                id=str(uuid.uuid4()), vendor="unknown", fields={}, field_details=[],
+                warnings=[f"Low OCR quality ({mean_ocr_conf:.0f}% mean word confidence, "
+                          f"{usable_words} usable words) - retake the photo in bright, "
+                          f"even light with the whole bill in frame",
+                          "No fields extracted to avoid wrong data - the raw OCR text is below"],
+                raw_text=" ".join(w.text for w in words)[:4000],
+            ).model_dump()
         pairs = pair_key_values(words)
 
         # Step 1: a quick pass to guess the supplier (needs no priors).
@@ -80,7 +84,7 @@ def _process_image(image_bytes: bytes) -> dict:
         field_map = {f.canonical: f.raw_value for f in fields if f.canonical}
         record = InvoiceRecord(
             id=str(uuid.uuid4()), vendor=vendor_hint,
-            fields=field_map, warnings=validate(field_map) + quality_warnings,
+            fields=field_map, warnings=validate(field_map),
             raw_text=raw_text[:4000],
             field_details=[f.model_dump() for f in fields],
         )

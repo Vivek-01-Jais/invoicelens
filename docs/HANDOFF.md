@@ -54,8 +54,8 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 | Results CSV | VERIFIED | `backend/experiments/results/model_comparison.csv` refreshed 2026-12-30 (canonical, 9 rows × 14 cols, unseen_*/variant_* metrics); stale `_latest` and timestamped CSVs deleted (F69) |
 | Frontend v2 (`frontend/src/*`, `docs/FRONTEND_DESIGN.md`) | VERIFIED | 4-page sidebar shell, dashboard KPIs/donut/bars, review filters + manual column assignment + raw OCR viewer, history search/filter/delete, analytics monthly/top invoices, `?page=` deep links; build 32 modules, 0 errors; 5 headless screenshots checked (F71/F73) |
 | Feature endpoints (`main.py`, `store.py`, `schemas.py`) | VERIFIED | `/api/invoices/demo` (default `header_name_invoice.png`), `/api/samples/{name}`, `/api/schema/columns` (30), `DELETE /api/invoices/{id}`; `field_details` persisted; confirmed-only spend analytics (F72) |
-| Real-invoice accuracy harness + visual notebook | VERIFIED | `experiments/real_invoice_accuracy.py` on 100 real/synthetic images (784 gold values): strict recall 0.1747, lenient 0.1901, precision 0.3356, auto-accept precision 0.4692; Sparrow 0.268/0.510/auto 28/30; notebook `notebooks/real_invoice_accuracy.ipynb` 17 cells, 4 charts, 0 errors (F75/F77) |
-| OCR safety guards | VERIFIED | layout garbage + table-header filter, long-line partial/ML block, multi-value auto-accept guard, duplicate canonical -> unmapped, low-quality warning; smoke 9/9, owner's low-light photo rows 25->8 + warning (F76/F78) |
+| Real-invoice accuracy harness + visual notebook | VERIFIED | `experiments/real_invoice_accuracy.py` on 100 real/synthetic images (784 gold values): strict recall 0.1684, lenient 0.1735, precision 0.3434, auto-accept precision 0.5041; Sparrow 0.268/0.547/auto 28/35; notebook `notebooks/real_invoice_accuracy.ipynb` 17 cells, 4 charts, 0 errors, numbers synced (F75/F77/F80) |
+| OCR safety guards + illumination preprocessing | VERIFIED | illumination normalisation + CLAHE; layout garbage/table-header filter; long-line partial/ML block; multi-value auto-accept guard; duplicate canonical -> unmapped; low-quality guard returns 0 fields + retake warning; smoke 9/9, owner's low-light photo 25/36 junk rows -> 0 fields + warning (F76/F78/F80) |
 | RAG vendor templates, Supabase schema, Docker/Render/Vercel configs | VERIFIED | files + docs |
 | Docs: FACTS (F1–F78), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–32) | VERIFIED | files in `docs/` |
 
@@ -65,8 +65,8 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 
 - **B1** 30-column schema still labelled DRAFT (owner accepted; refine aliases in docs first).
 - **B5 RESOLVED** Field-level accuracy on real/synthetic images measured on 100 documents / 784
-  gold values (F75/F77): 0.1901 lenient recall, 0.3356 precision overall; 0.268 recall / 0.510
-  precision / 93% auto-accept precision on real labelled invoices (Sparrow). Report both this and
+  gold values (F80): 0.1735 lenient recall, 0.3434 precision overall; 0.268 recall / 0.547
+  precision / 80% auto-accept precision on real labelled invoices (Sparrow). Report both this and
   label-classifier scores (0.9298 variant / 0.5594 unseen wording) — never one without the other.
 - **B7** Not deployed live yet (Vercel + Render + Supabase config ready).
 - **B8** Deck + report not started (intentional: owner asked to wait for go).
@@ -86,7 +86,7 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 2. **6-slide deck + report** — ONLY when owner explicitly says go: Problem Statement, Overall
    Solution Approach, Key Findings, Further Improvement Areas / Next Steps, Justification of the
    Overall Project. Use label-classifier numbers (0.9298 variant / 0.5594 unseen wording) AND
-   full-pipeline accuracy (0.1901 recall / 0.3356 precision / 0.4692 auto-accept precision),
+   full-pipeline accuracy (0.1735 recall / 0.3434 precision / 0.5041 auto-accept precision),
    never 0.9421 alone.
 3. **Live deploy** (HIGH): Render (backend Docker) → Vercel (frontend) → optional Supabase, for
    screenshots/demo in the presentation.
