@@ -57,7 +57,8 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 | Real-invoice accuracy harness + visual notebook | VERIFIED | `experiments/real_invoice_accuracy.py` on 100 real/synthetic images (784 gold values): strict recall 0.1747, lenient 0.1849, precision 0.3444, auto-accept precision 0.5191; Sparrow 0.268/0.528/auto 28/30; notebook `notebooks/real_invoice_accuracy.ipynb` 17 cells, 4 charts, 0 errors, numbers synced (F75/F77/F80/F81) |
 | OCR safety guards + illumination preprocessing | VERIFIED | illumination normalisation + CLAHE; adaptive Tesseract PSM 6/11 selection (higher-confidence reading); layout garbage/table-header filter; long-line partial/ML block; multi-value auto-accept guard; duplicate canonical -> unmapped; low-quality guard returns 0 fields + retake warning; smoke 9/9, owner's low-light photo 25/36 junk rows -> 0 fields + warning (F76/F78/F80/F81) |
 | RAG vendor templates, Supabase schema, Docker/Render/Vercel configs | VERIFIED | files + docs |
-| Docs: FACTS (F1–F78), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–32) | VERIFIED | files in `docs/` |
+| Submission deliverables | VERIFIED | `InvoiceLens_Presentation.pptx` (6 slides, all 5 mail sections + quantified findings), `docs/InvoiceLens_Report.docx` (5 sections + appendix, 5 tables, 2 figures), `docs/figures/`; public GitHub repo `https://github.com/Vivek-01-Jais/invoicelens` pushed via Windows Credential Manager auth (F82) |
+| Docs: FACTS (F1–F82), CHANGELOG, DECISIONS, BUILD_LOG.docx (entries 1–35) | VERIFIED | files in `docs/` |
 
 ---
 
@@ -80,18 +81,12 @@ Remaining for competition (mail: 5–6 slides, dataset used, source code, GitHub
 
 ## Exact next action (competition mail checklist: deadline 31 Dec 2026)
 
-1. **GitHub repository** (MUST): push complete `D:\DataScience-Project` source + dataset manifest/
-   links, then submit the repo link through the competition Google Form (with 5–6 slides, dataset
-   used, source code). Needs owner's GitHub repo URL / login.
-2. **6-slide deck + report** — ONLY when owner explicitly says go: Problem Statement, Overall
-   Solution Approach, Key Findings, Further Improvement Areas / Next Steps, Justification of the
-   Overall Project. Use label-classifier numbers (0.9298 variant / 0.5594 unseen wording) AND
-   full-pipeline accuracy (0.1849 recall / 0.3444 precision / 0.5191 auto-accept precision),
-   never 0.9421 alone.
-3. **Live deploy** (HIGH): Render (backend Docker) → Vercel (frontend) → optional Supabase, for
-   screenshots/demo in the presentation.
-4. **Optional ML improvements** (after submission): table/summary alignment, receipt entity path,
-   better photo guidance/OCR, GSTIN digit repair, more real label wording mining.
+1. **Submit via Google Form** (MUST, deadline 31 Dec): `https://github.com/Vivek-01-Jais/invoicelens`
+   + `InvoiceLens_Presentation.pptx` (6 slides) + dataset list in README + source code.
+2. **Supabase + live deploy** (owner requested): create Supabase Free project (DB + storage), set
+   `SUPABASE_URL` / `SUPABASE_KEY` on Render, deploy backend Docker on Render + frontend on Vercel.
+3. **ML improvements (one by one, owner's order)**: receipt entity path -> live camera quality meter
+   -> table/summary alignment + GSTIN repair -> PaddleOCR fallback benchmark -> more real label wording.
 5. Clean state: the 8 older throwaway test records + 1 stray demo record in
    `backend/app/data/invoices.json` were cleared on 30 Dec during API cleanup (the filter command
    deleted all 9, not just the demo record); `vendor_templates.json` (2 learned templates) is

@@ -27,7 +27,9 @@
 | Backend API | health, upload, demo, list, get, patch, confirm, delete, analytics — all 200 over HTTP | F50/F72 |
 | Storage | Supabase schema.sql + local JSON fallback | files |
 | Deploy config | Dockerfile, render.yaml, Vercel-ready Vite build | files |
-| Docs | contract, rules, schema, tech chart, setup guide, single Word BUILD_LOG (entries 1–31) | docs/ |
+| Submission deck + report | `InvoiceLens_Presentation.pptx` (6 slides, 5 mail sections), `docs/InvoiceLens_Report.docx` (5 sections + appendix), `docs/figures/` | F82 |
+| GitHub repo | Public repo `https://github.com/Vivek-01-Jais/invoicelens` created + pushed via Windows Credential Manager auth | F82 |
+| Docs | contract, rules, schema, tech chart, setup guide, single Word BUILD_LOG (entries 1–35) | docs/ |
 
 ## ⌛ PENDING for competition (mail requirements + ML backlog)
 
@@ -53,9 +55,9 @@
 
 ## 🎯 Definition of done (competition)
 
-- [ ] GitHub repo pushed + link submitted via Google Form (with dataset used & source code)
-- [ ] 6 slides ready (problem → approach → findings → impact)
-- [ ] Report with all 5 mail sections, real metrics
+- [x] GitHub repo pushed: `https://github.com/Vivek-01-Jais/invoicelens` (submit link via Google Form)
+- [x] 6 slides ready (`InvoiceLens_Presentation.pptx`: problem → approach → findings → impact)
+- [x] Report with all 5 mail sections, real metrics (`docs/InvoiceLens_Report.docx`)
 - [x] ML pipeline: datasets → cleaning → features → comparison → saved model → notebook
 - [x] Label-classifier leakage audit + honest unseen-wording evaluation
 - [x] Field-level accuracy table from real/synthetic invoice images (100 docs, 784 gold values)
