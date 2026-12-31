@@ -47,8 +47,9 @@ to upload `backend/` manually. If you prefer WinSCP, upload the whole `backend/`
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/Vivek-01-Jais/invoicelens/main/deploy/aws_ubuntu_setup.sh)
 ```
-or, if you uploaded the repo via WinSCP:
+or, if you uploaded the repo via WinSCP (strip Windows CRLF line endings first):
 ```bash
+sed -i 's/\r$//' ~/invoicelens/deploy/aws_ubuntu_setup.sh
 bash ~/invoicelens/deploy/aws_ubuntu_setup.sh
 ```
 
