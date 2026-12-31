@@ -9,13 +9,14 @@ create table if not exists vendors (
   created_at timestamptz default now()
 );
 
+-- Primary table used by backend/app/store.py over PostgREST (single-row JSONB fields contract).
 create table if not exists invoices (
   id uuid primary key,
-  vendor_id uuid references vendors(id),
   vendor text default 'unknown',
-  file_path text,
-  raw_text text,
-  grand_total numeric,
+  fields jsonb default '{}'::jsonb,
+  warnings jsonb default '[]'::jsonb,
+  raw_text text default '',
+  field_details jsonb default '[]'::jsonb,
   status text default 'extracted',
   created_at timestamptz default now()
 );
@@ -56,6 +57,6 @@ create table if not exists audit_log (
   changed_at timestamptz default now()
 );
 
-create index if not exists idx_invoices_created on invoices(created_at);
+create index if not exists idx_invoices_created on invoices(created_at desc);
 create index if not exists idx_fields_invoice on invoice_fields(invoice_id);
 create index if not exists idx_templates_vendor on vendor_templates(vendor);

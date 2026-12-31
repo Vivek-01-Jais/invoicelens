@@ -70,7 +70,8 @@ def update_field(record_id: str, field: str, value, reviewed: bool = True) -> di
         import requests
         r = requests.patch(f"{SUPABASE_URL}/rest/v1/invoices", headers=_headers(),
                            params={"id": f"eq.{record_id}"},
-                           json={"fields": record["fields"], "status": record["status"]}, timeout=20)
+                           json={"fields": record["fields"], "status": record["status"],
+                                 "field_details": record.get("field_details", [])}, timeout=20)
         r.raise_for_status()
     else:
         records = _local_records()

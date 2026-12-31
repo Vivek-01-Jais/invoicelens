@@ -61,12 +61,18 @@ npm run dev
 Open `http://localhost:5173`. Without Supabase credentials the app saves to
 `backend/app/data/invoices.json`.
 
-## Deploy
+## Deploy (with Supabase)
 
-1. Supabase: run `database/schema.sql` in the SQL editor (optional but recommended).
-2. Render: deploy `backend/` as a Docker web service using `backend/render.yaml`.
-3. Vercel: import `frontend/` as a Vite project; set the API URL if needed.
-4. Set `CORS_ORIGINS` on the backend to the Vercel URL.
+1. **Supabase (free)**: create a project → run `database/schema.sql` in the SQL editor → copy the
+   **Project URL** and **service_role** key (server-side only; never expose it to the browser).
+2. **Local Supabase mode**: copy `backend/.env.example` to `backend/.env` and set `SUPABASE_URL`
+   and `SUPABASE_KEY`; leave them blank for the local JSON fallback.
+3. **Render**: deploy `backend/` as a Docker web service using `backend/render.yaml`; add
+   `SUPABASE_URL`, `SUPABASE_KEY` and `CORS_ORIGINS` (your Vercel URL) in Render environment variables.
+   `Dockerfile` installs Tesseract 5 + Hindi traineddata, so bilingual OCR works on free tier.
+4. **Vercel**: import `frontend/` as a Vite project; set the API URL to your Render backend.
+5. Both `invoices` (fields, warnings, field_details) and learned `vendor_templates` persist in
+   Supabase, so confirmations survive Render's ephemeral filesystem restarts.
 
 ## ML & verification
 

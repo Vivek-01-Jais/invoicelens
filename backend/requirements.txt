@@ -10,5 +10,6 @@ rapidfuzz
 requests
 pandas
 scikit-learn
+joblib
 # Optional upgrade only (heavier): sentence-transformers
 # Optional, only for dataset mining / retraining from data/raw (not needed to run the API): pyarrow

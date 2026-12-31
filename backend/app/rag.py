@@ -3,10 +3,16 @@
 # FROM WHERE: TF-IDF + cosine similarity (zero extra dependencies, free-tier safe).
 #            sentence-transformers can be swapped in later for true embeddings.
 import json
-from .config import DATA_DIR
+from .config import DATA_DIR, SUPABASE_URL, SUPABASE_KEY
 from .schemas import InvoiceRecord
 
 TEMPLATE_FILE = DATA_DIR / "vendor_templates.json"
+
+
+def _headers() -> dict:
+    return {"apikey": SUPABASE_KEY, "Authorization": f"Bearer {SUPABASE_KEY}",
+            "Content-Type": "application/json",
+            "Prefer": "return=representation,resolution=merge-duplicates"}
 
 
 def template_count() -> int:
@@ -14,14 +20,45 @@ def template_count() -> int:
     return len(_load())
 
 
-def _load() -> dict:
+def _load_local() -> dict:
     if not TEMPLATE_FILE.exists():
         return {}
     return json.loads(TEMPLATE_FILE.read_text(encoding="utf-8"))
 
 
+def _load() -> dict:
+    """Read learned templates from Supabase when configured, else local JSON.
+
+    Render Free has an ephemeral filesystem, so Supabase persistence is essential for
+    vendor templates to survive a restart once deployed.
+    """
+    if SUPABASE_URL and SUPABASE_KEY:
+        try:
+            import requests
+            r = requests.get(f"{SUPABASE_URL}/rest/v1/vendor_templates", headers=_headers(),
+                             params={"select": "vendor,field_map_json"}, timeout=20)
+            r.raise_for_status()
+            return {row["vendor"]: {"vendor": row["vendor"],
+                                    "field_map": row.get("field_map_json") or {},
+                                    "similarity": 1.0} for row in r.json()}
+        except Exception:
+            return _load_local()
+    return _load_local()
+
+
 def _save(templates: dict) -> None:
+    # Local copy always written (fast local dev + fallback); Supabase upsert keeps it durable in cloud.
     TEMPLATE_FILE.write_text(json.dumps(templates, indent=2), encoding="utf-8")
+    if SUPABASE_URL and SUPABASE_KEY and templates:
+        try:
+            import requests
+            payload = [{"vendor": vendor, "field_map_json": tmpl.get("field_map", {})}
+                       for vendor, tmpl in templates.items()]
+            r = requests.post(f"{SUPABASE_URL}/rest/v1/vendor_templates", headers=_headers(),
+                              json=payload, timeout=20)
+            r.raise_for_status()
+        except Exception:
+            pass   # never fail an invoice confirmation on a transient DB error
 
 
 def _vectorise(texts: list[str]):

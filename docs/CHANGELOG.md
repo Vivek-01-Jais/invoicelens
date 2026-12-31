@@ -90,6 +90,7 @@ Format: `YYYY-MM-DD | item | change | verification output`
 2026-12-31 | backend/app/ocr_engine.py + harness results + accuracy notebook | adaptive Tesseract PSM 6/11 selection (keep higher mean confidence); re-ran 100-image harness and re-executed notebook | owner photo conf 33->37%, still <55 gate -> 0 fields; GST conf 87->93%; strict 0.1747, lenient 0.1849, precision 0.3444, auto-accept 0.5191; notebook 4 charts, 0 errors (F81)
 2026-12-31 | InvoiceLens_Presentation.pptx + docs/InvoiceLens_Report.docx + docs/figures/ | built 6-slide presentation and 5-section competition report from verified F1-F81 metrics, dataset table, GitHub link and UI screenshots | pptx 6 slides / 2 tables / 1 figure; docx 54 paragraphs / 5 tables / 2 figures / 433.4 KB (F82)
 2026-12-31 | GitHub | verified git auth via Windows Credential Manager (Vivek-01-Jais), created public repo `Vivek-01-Jais/invoicelens` and pushed main | GitHub API 201 + `git push -u origin main` OK; repo link https://github.com/Vivek-01-Jais/invoicelens (F82)
+2026-12-31 | database/schema.sql, backend/app/{store,rag}.py, .env.example, requirements.txt, README.md | Supabase readiness: invoices JSONB schema matches store.py, field_details synced on PATCH, vendor_templates persisted in Supabase with local fallback, service_role note, joblib explicit, deploy guide | full save/list/patch/spend/template-upsert/delete round-trip against local PostgREST stub OK (F83)
 ```
 
 Rule: no entry without a verification output. Never edit old entries.
