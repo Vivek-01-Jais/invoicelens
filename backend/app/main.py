@@ -146,6 +146,12 @@ def list_invoices(limit: int = 100):
     return store.list_records(limit)
 
 
+@app.get("/api/register")
+def register(limit: int = 1000):
+    """30-column spreadsheet view: one row per saved invoice, values in canonical columns."""
+    return store.register_rows(limit)
+
+
 @app.get("/api/invoices/{record_id}")
 def get_invoice(record_id: str):
     record = store.get_record(record_id)

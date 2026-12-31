@@ -10,7 +10,7 @@
 |-------|------|
 | App shell | Left dark sidebar (260px: brand + 4 nav items + engine-status card) + right content column; collapses to a top bar under 900px |
 | Top bar | Page title + one-line subtitle (left) · workspace chip + primary "New invoice" button (right) |
-| Pages | Dashboard (new default) · Upload · History · Analytics — React state, no router |
+| Pages | Dashboard (new default) · Upload · **Register** · History · Analytics — React state, no router, bookmarkable `?page=` |
 | Review workspace | Two panes via CSS Grid: left = invoice image (5/12, sticky), right = field table (7/12); single column on mobile |
 | Spacing | 8px scale: 8 / 16 / 24 / 32; gap 16px between cards |
 | z-index | base 0 → panels 1 → sticky header/bar 10 → modal 100 → toast 200 |
@@ -73,7 +73,12 @@ version. No external icon font.
      Confidence % + coloured bar · Status pill;
    - bottom: sticky Confirm bar with "N to review · M edited" and Confirm & save; after confirm a
      success banner says the vendor template was updated.
-3. **History page** — search box (vendor / bill no / date / total), status filter chips
+3. **Register page (30-column data sheet)** — one invoice per row, one cell per canonical column
+   from `GET /api/register`; sticky Vendor / Bill no / Status identity columns, horizontally
+   scrollable 30 columns, filled vs empty cells, search + status filter, Open to review,
+   one-click **Export CSV**. Auto-accepted values land immediately; `In review` rows are labelled
+   so unconfirmed values are never mistaken for final data.
+4. **History page** — search box (vendor / bill no / date / total), status filter chips
    (All / Confirmed / Extracted), count chip, table: vendor with initial avatar, bill no, invoice
    date, total, status, saved date, actions (Open · Delete with inline confirm). Row click opens
    the record in the review workspace. Distinct empty states for "no invoices yet" and

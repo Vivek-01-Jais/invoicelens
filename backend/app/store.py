@@ -5,6 +5,7 @@ import json
 import uuid
 from datetime import datetime
 from .config import DATA_DIR, SUPABASE_URL, SUPABASE_KEY
+from .schema import SCHEMA
 from .schemas import InvoiceRecord
 
 LOCAL_FILE = DATA_DIR / "invoices.json"
@@ -96,6 +97,26 @@ def delete_record(record_id: str) -> bool:
         return False
     LOCAL_FILE.write_text(json.dumps(kept, indent=2), encoding="utf-8")
     return True
+
+
+def register_rows(limit: int = 1000) -> dict:
+    """Pivot saved invoices into a 30-column register: one row per invoice, one cell per column.
+
+    Auto-accepted fields land in their canonical column immediately; fields waiting for human
+    review appear in the register too but the record status tells you it is not yet confirmed.
+    """
+    columns = list(SCHEMA.keys())
+    rows = []
+    for rec in list_records(limit):
+        saved = {k: v for k, v in (rec.get("fields") or {}).items() if not str(k).startswith("_")}
+        rows.append({
+            "id": rec.get("id"),
+            "vendor": rec.get("vendor", "unknown"),
+            "status": rec.get("status", "extracted"),
+            "created_at": rec.get("created_at", ""),
+            "cells": {col: ("" if saved.get(col) in (None, "") else str(saved[col])) for col in columns},
+        })
+    return {"columns": columns, "rows": rows}
 
 
 def _to_float(value) -> float | None:

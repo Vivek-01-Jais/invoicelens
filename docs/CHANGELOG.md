@@ -94,6 +94,8 @@ Format: `YYYY-MM-DD | item | change | verification output`
 2026-12-31 | backend/app/receipts.py + main.py | receipt entity path for unlabelled bills (vendor/date/bill no/total/first item, needs_review <=0.80, low-OCR guard first); re-ran 100-image harness, synced notebook/report/deck | strict 0.1798, lenient 0.1926, precision 0.3363, auto-accept 0.5191; SROIE recall 0.080->0.140; smoke 9/9 (F84)
 2026-12-31 | frontend/src/{quality.js,pages/UploadPage.jsx,styles.css} | live camera + selected-file quality meter (brightness & Laplacian sharpness, calibrated on real photos) warns 'Too dark' / 'Blurry or out of focus' before OCR | npm build 33 modules, 0 errors (F85)
 2026-12-31 | deploy/aws_ubuntu_setup.sh + docs/AWS_DEPLOY.md | AWS EC2 + PuTTY/WinSCP deployment path (Tesseract+Hindi, Python venv, systemd, Nginx, frontend/dist); EC2 EBS makes Supabase optional | Git Bash `bash -n` OK (F86)
+2026-12-31 | backend/app/{store,main}.py + frontend/src/{pages/RegisterPage.jsx,App.jsx,Sidebar.jsx,styles.css} + docs/figures/ui_register.png | 30-column Register sheet: GET /api/register pivots invoices into 30 columns; sticky identity columns, search/filter, Open, CSV export | API 30 cols/4 rows OK; npm build 34 modules, 0 errors (F87)
+2026-12-31 | InvoiceLens_Presentation.pptx + docs/InvoiceLens_Report.docx + docs/FRONTEND_DESIGN.md | updated PPT (Register screenshot + 6-row future scope) and report (§2 Register, §4 Phase 2 inventory/CRM, consent note) | pptx 6 slides, docx 55 paragraphs / 5 tables / 2 figures (F87/F88)
 ```
 
 Rule: no entry without a verification output. Never edit old entries.

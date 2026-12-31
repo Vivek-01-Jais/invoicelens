@@ -351,6 +351,24 @@ th { color: var(--muted); font-size: 11px; font-weight: 700; text-transform: upp
 .empty-state strong { font-size: 16px; }
 .empty-state p { margin: 0 0 6px; }
 
+/* ---- 30-column Register sheet ---- */
+.register-card .card-head p { max-inline-size: 90ch; }
+.register-scroll { overflow: auto; max-height: 68vh; border: 1px solid var(--line); border-radius: 11px; }
+.register-table { width: max-content; min-width: 100%; border-collapse: separate; border-spacing: 0; font-size: 12px; }
+.register-table th, .register-table td { padding: 9px 11px; border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line); white-space: nowrap; }
+.register-table thead th { position: sticky; top: 0; z-index: 2; background: #EEF2FF;
+  color: var(--primary); font-size: 11px; font-weight: 700; text-transform: none; letter-spacing: 0; }
+.register-table .sticky-col { position: sticky; z-index: 3; background: var(--surface); }
+.register-table thead .sticky-col { z-index: 4; background: #E0E7FF; }
+.register-table .col-vendor { left: 0; min-width: 165px; }
+.register-table .col-bill { left: 165px; min-width: 115px; }
+.register-table .col-status { left: 280px; min-width: 120px; }
+.register-table .col-vendor small { display: block; font-size: 10px; }
+.register-table td.filled { font-weight: 600; color: var(--ink); background: #F8FAFF; }
+.register-table td.blank { color: #CBD5E1; text-align: center; }
+.register-table .col-action button { white-space: nowrap; }
+
 /* ---- Analytics ---- */
 .analytics { display: grid; gap: 16px; }
 .analytics-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; align-items: start; }

@@ -5,6 +5,7 @@ import Icon from './icons'
 const NAV = [
   { key: 'dashboard', label: 'Dashboard', icon: 'dashboard' },
   { key: 'upload', label: 'Upload', icon: 'upload' },
+  { key: 'register', label: 'Register', icon: 'layers' },
   { key: 'history', label: 'History', icon: 'history' },
   { key: 'analytics', label: 'Analytics', icon: 'chart' },
 ]

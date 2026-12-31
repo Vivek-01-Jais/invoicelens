@@ -4,6 +4,7 @@ import Sidebar from './Sidebar'                                      // app shel
 import Dashboard from './pages/Dashboard'                            // landing overview
 import UploadPage from './pages/UploadPage'                          // capture / drop step
 import ReviewWorkspace from './pages/ReviewWorkspace'                // field review + confirm
+import RegisterPage from './pages/RegisterPage'                      // 30-column spreadsheet view
 import HistoryPage from './pages/HistoryPage'                        // saved invoices
 import AnalyticsPage from './pages/AnalyticsPage'                    // spend insights
 import Icon from './icons'                                           // inline SVG icons
@@ -12,6 +13,7 @@ import { prettyColumn } from './format'                              // label fo
 const PAGE_META = {
   dashboard: { title: 'Dashboard', sub: 'Your invoice pipeline, spend and recent work at a glance' },
   upload: { title: 'Upload & review', sub: 'Turn any invoice photo into clean, structured fields' },
+  register: { title: '30-column register', sub: 'Every invoice as a row; each extracted value in its canonical column' },
   history: { title: 'Invoice history', sub: 'Every saved invoice — search, reopen or remove' },
   analytics: { title: 'Spend analytics', sub: 'Vendor-wise spend and review progress from confirmed invoices' },
 }
@@ -32,6 +34,7 @@ function initialPage() {
 export default function App() {
   const [page, setPage] = useState(initialPage)
   const [records, setRecords] = useState([])
+  const [registerData, setRegisterData] = useState(null)
   const [analytics, setAnalytics] = useState(null)
   const [columns, setColumns] = useState([])
   const [busy, setBusy] = useState(false)
@@ -59,11 +62,12 @@ export default function App() {
 
   async function refresh() {
     try {
-      const [list, stats] = await Promise.all([
-        api('/api/invoices?limit=100'), api('/api/analytics/spend'),
+      const [list, stats, reg] = await Promise.all([
+        api('/api/invoices?limit=100'), api('/api/analytics/spend'), api('/api/register'),
       ])
       setRecords(list)
       setAnalytics(stats)
+      setRegisterData(reg)
     } catch (err) {
       setError(err.message || String(err))
     }
@@ -71,8 +75,13 @@ export default function App() {
 
   useEffect(() => {
     refresh()
+    api('/api/register').then(setRegisterData).catch(() => {})
     api('/api/schema/columns').then(r => setColumns(r.columns || [])).catch(() => {})
   }, [])
+
+  useEffect(() => {
+    if (page === 'register') api('/api/register').then(setRegisterData).catch(() => {})
+  }, [page])
 
   function stopCamera() {
     if (streamRef.current) {
@@ -298,6 +307,9 @@ export default function App() {
                         onStartCamera={startCamera} onCapture={capturePhoto}
                         onStopCamera={stopCamera} onClear={clearWorkspace} />
           ))}
+          {page === 'register' && (
+            <RegisterPage register={registerData} onOpenRecord={openRecord} onNavigate={navigate} />
+          )}
           {page === 'history' && (
             <HistoryPage records={records} onOpenRecord={openRecord}
                          onDelete={deleteRecord} onNavigate={navigate} />

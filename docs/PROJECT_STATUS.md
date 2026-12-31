@@ -33,6 +33,7 @@
 | Supabase readiness | `invoices` JSONB schema + `vendor_templates` persistence verified via local PostgREST stub; live project credentials still needed | F83 |
 | AWS EC2 deploy path | `deploy/aws_ubuntu_setup.sh` + `docs/AWS_DEPLOY.md` ready for PuTTY/WinSCP; EBS persists data so Supabase optional | F86 |
 | Camera quality meter | Live brightness + Laplacian sharpness check warns Too dark / Blurry before OCR (calibrated on real photos) | F85 |
+| 30-column Register | `GET /api/register` + Register page: one invoice per row, values in canonical columns, search/filter + CSV export; PPT & report updated | F87 |
 | Docs | contract, rules, schema, tech chart, setup guide, single Word BUILD_LOG (entries 1–35) | docs/ |
 
 ## ⌛ PENDING for competition (mail requirements + ML backlog)
