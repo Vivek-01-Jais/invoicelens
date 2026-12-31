@@ -93,6 +93,7 @@ Format: `YYYY-MM-DD | item | change | verification output`
 2026-12-31 | database/schema.sql, backend/app/{store,rag}.py, .env.example, requirements.txt, README.md | Supabase readiness: invoices JSONB schema matches store.py, field_details synced on PATCH, vendor_templates persisted in Supabase with local fallback, service_role note, joblib explicit, deploy guide | full save/list/patch/spend/template-upsert/delete round-trip against local PostgREST stub OK (F83)
 2026-12-31 | backend/app/receipts.py + main.py | receipt entity path for unlabelled bills (vendor/date/bill no/total/first item, needs_review <=0.80, low-OCR guard first); re-ran 100-image harness, synced notebook/report/deck | strict 0.1798, lenient 0.1926, precision 0.3363, auto-accept 0.5191; SROIE recall 0.080->0.140; smoke 9/9 (F84)
 2026-12-31 | frontend/src/{quality.js,pages/UploadPage.jsx,styles.css} | live camera + selected-file quality meter (brightness & Laplacian sharpness, calibrated on real photos) warns 'Too dark' / 'Blurry or out of focus' before OCR | npm build 33 modules, 0 errors (F85)
+2026-12-31 | deploy/aws_ubuntu_setup.sh + docs/AWS_DEPLOY.md | AWS EC2 + PuTTY/WinSCP deployment path (Tesseract+Hindi, Python venv, systemd, Nginx, frontend/dist); EC2 EBS makes Supabase optional | Git Bash `bash -n` OK (F86)
 ```
 
 Rule: no entry without a verification output. Never edit old entries.
